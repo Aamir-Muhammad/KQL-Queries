@@ -1,0 +1,133 @@
+// Detection Name: TH - Vinci RAT (Microsoft Store "Setup Assistant" Backdoor) - IOC & High-Fidelity TTP Hunt
+// Source: https://www.esentire.com/blog/vinci-rat-lives-in-the-microsoft-store
+// MITRE ATT&CK: T1189, T1204.002, T1059.001, T1059.003, T1059.007, T1027, T1562.001, T1053.005, T1218.011, T1071.001, T1105, T1016
+// Author: Aamir Muhammad
+let LookBack = 30d;
+let TZ = "Asia/Dubai";
+let ToLocal = (t:datetime) { format_datetime(datetime_utc_to_local(t, TZ), "yyyy-MM-dd HH:mm:ss") };
+let ChainWin = 2h;
+let IocSHA256 = dynamic(["8beaa8db7b85c08de59313a53c67e7ed0f1c62cd54991555d41561b68c49808f", "28ef014272655afc4e5246c1661abf81a7807e2a3e445cbdf00fa73aaab08414",
+    "422fed3be685f2ccb5bdfbad489584d11e9b266c61eb8c5d521e4f7c7d2ff341", "8eea1de7ad1e4483b8c92f484662a4d67b7a0343fcfe9a233997a39a9c8bfd96",
+    "5d05b6b278fe0733ed796ffc9bd322b46d964eeb4f9a72e8737ae9fdb062c0f5", "7e68eeee6a3e02a1c80dc743234a51bc32c0b377baa1042b9484b70cde9176f3",
+    "2a4ea0bce6e7d5c182a2af9ac0a6bd040b0fcb3671d8f7342d68a0c0a745128f"]);
+let IocDomains = dynamic(["setup-assistant.com", "monkeysholder.info", "codes-team.com"]);
+let IocIPs = dynamic(["67.43.239.139"]);
+let PsBins = dynamic(["powershell.exe", "pwsh.exe"]);
+let MsStorePaths = dynamic([@"\WindowsApps\Microsoft.", @"\WindowsApps\MicrosoftCorporationII.", @"\WindowsApps\MicrosoftWindows."]);
+let TrustedStoreApps = dynamic([@"\WindowsApps\OpenAI.Codex_"]);
+let VinciAppTerms = dynamic(["setup-assistant", "SetupAssistant", "Setup Assistant", "ETPS"]);
+let StoreBackdoorRegex = @"-noprofile\s+-noninteractive\s+-(command\s+-\s*$|encodedcommand\s+[a-z0-9+/=]{20,})";
+let RatFilelessRegex = @"-noprofile\s+-noni\s+-w\s+hidden\s+-enc\s+[a-z0-9+/=]{20,}";
+let RatFilePsRegex = @"-noprofile\s+-executionpolicy\s+bypass\s+-file\s+\x22?[a-z]:\\users\\[^\\]+\\appdata\\local\\temp\\\d+\.ps1";
+let ReverseShellRegex = @"/k\s+chcp\s+65001";
+let SchTaskRegex = @"(/sc\s+minute\b.*/mo\s+10\b|/mo\s+10\b.*/sc\s+minute\b)";
+let CriticalLogic = dynamic(["Vinci_IOC_Hash_Execution", "Vinci_IOC_Hash_FileWrite", "Vinci_IOC_In_CommandLine", "Vinci_Stager_AMSI_ScanContent_Patch", "Vinci_SetupAssistant_Backdoor_Spawned_PowerShell",
+    "Vinci_Lure_Downloaded_From_FakeSite", "Vinci_IOC_C2_Connection", "Vinci_Malformed_UserAgent_HTTP_Beacon", "Vinci_IOC_Domain_Resolution", "Vinci_Lure_Or_C2_URL_Clicked"]);
+let ProcHits = DeviceProcessEvents
+| where Timestamp > ago(LookBack)
+| where SHA256 in~ (IocSHA256) or InitiatingProcessSHA256 in~ (IocSHA256)
+    or FileName =~ "Snipping-Tool.exe" or InitiatingProcessFileName =~ "Snipping-Tool.exe"
+    or ProcessCommandLine has_any (IocDomains) or ProcessCommandLine has_any (IocIPs)
+    or (FileName in~ (PsBins) and (ProcessCommandLine has "NoProfile" or ProcessCommandLine contains "canContent$" or ProcessCommandLine contains "iUtils$" or ProcessCommandLine contains "_s05F"))
+    or (FileName =~ "cmd.exe" and ProcessCommandLine has "65001" and InitiatingProcessFileName in~ (PsBins))
+    or (FileName =~ "schtasks.exe" and ProcessCommandLine has "minute")
+    or (FileName =~ "rundll32.exe" and InitiatingProcessFileName in~ (PsBins))
+| extend Cmd = tolower(ProcessCommandLine)
+| extend IsThirdPartyStoreApp = InitiatingProcessFolderPath has @"\WindowsApps\" and not(InitiatingProcessFolderPath has_any (MsStorePaths)) and not(InitiatingProcessFolderPath has_any (TrustedStoreApps))
+| extend HuntLogic = case(
+    SHA256 in~ (IocSHA256) or InitiatingProcessSHA256 in~ (IocSHA256), "Vinci_IOC_Hash_Execution",
+    ProcessCommandLine has_any (IocDomains) or ProcessCommandLine has_any (IocIPs), "Vinci_IOC_In_CommandLine",
+    FileName in~ (PsBins) and (Cmd contains "cancontent$" or Cmd contains "iutils$" or Cmd contains "_s05f"), "Vinci_Stager_AMSI_ScanContent_Patch",
+    FileName in~ (PsBins) and IsThirdPartyStoreApp and InitiatingProcessFolderPath has_any (VinciAppTerms) and Cmd matches regex StoreBackdoorRegex, "Vinci_SetupAssistant_Backdoor_Spawned_PowerShell",
+    FileName in~ (PsBins) and IsThirdPartyStoreApp and Cmd matches regex StoreBackdoorRegex, "Vinci_StoreApp_Spawned_Stdin_Or_Encoded_PowerShell",
+    FileName in~ (PsBins) and InitiatingProcessFileName in~ (PsBins) and Cmd matches regex RatFilelessRegex, "Vinci_RAT_Fileless_Hidden_Encoded_PowerShell",
+    FileName in~ (PsBins) and InitiatingProcessFileName in~ (PsBins) and Cmd matches regex RatFilePsRegex, "Vinci_RAT_Temp_NumericPs1_Execution",
+    FileName =~ "cmd.exe" and InitiatingProcessFileName in~ (PsBins) and Cmd matches regex ReverseShellRegex, "Vinci_RAT_ReverseShell_cmd_chcp65001",
+    FileName =~ "schtasks.exe" and Cmd has "/create" and Cmd has_any ("powershell", "pwsh") and Cmd matches regex SchTaskRegex, "Vinci_Stager_ScheduledTask_10min_PowerShell",
+    FileName =~ "Snipping-Tool.exe" or InitiatingProcessFileName =~ "Snipping-Tool.exe", "Vinci_Lure_SnippingTool_StoreInstaller_Executed",
+    FileName =~ "rundll32.exe" and InitiatingProcessFileName in~ (PsBins) and Cmd has @"\appdata\local\temp\", "PowerShell_Rundll32_Temp_DLL (context)",
+    "")
+| where isnotempty(HuntLogic)
+| project Timestamp, DeviceName, AccountName, HuntLogic, HuntObject = strcat(FolderPath, "\n", ProcessCommandLine), Leaf = FileName, LeafCmd = ProcessCommandLine, SHA256,
+    InitiatingProcessParentFileName, InitiatingProcessFileName, InitiatingProcessCommandLine;
+let FileHits = DeviceFileEvents
+| where Timestamp > ago(LookBack)
+| where ActionType in ("FileCreated", "FileRenamed", "FileModified")
+| where SHA256 in~ (IocSHA256) or FileName =~ "Snipping-Tool.exe" or FileOriginUrl has_any (IocDomains) or FileOriginReferrerUrl has_any (IocDomains)
+| extend HuntLogic = case(
+    SHA256 in~ (IocSHA256), "Vinci_IOC_Hash_FileWrite",
+    FileOriginUrl has_any (IocDomains) or FileOriginReferrerUrl has_any (IocDomains), "Vinci_Lure_Downloaded_From_FakeSite",
+    "Vinci_Lure_SnippingTool_Installer_Downloaded")
+| project Timestamp, DeviceName, AccountName = InitiatingProcessAccountName, HuntLogic,
+    HuntObject = strcat(ActionType, ": ", FolderPath, "\nOrigin: ", coalesce(FileOriginUrl, "-"), "\nReferrer: ", coalesce(FileOriginReferrerUrl, "-")),
+    Leaf = strcat("Write: ", FileName), LeafCmd = FolderPath, SHA256, InitiatingProcessParentFileName, InitiatingProcessFileName, InitiatingProcessCommandLine;
+let NetHits = union isfuzzy=true
+    (DeviceNetworkEvents
+     | where Timestamp > ago(LookBack)
+     | extend RemoteIP = replace_string(RemoteIP, "::ffff:", "")
+     | where RemoteIP in (IocIPs) or RemoteUrl has_any (IocDomains)
+         or (ActionType == "HttpConnectionInspected" and (AdditionalFields contains "Win64; x64 AppleWebKit" or AdditionalFields has_any (IocDomains) or AdditionalFields contains "api.php?d5758ec1"))
+         or (RemoteUrl has "api.ipify.org" and InitiatingProcessFolderPath has @"\WindowsApps\" and not(InitiatingProcessFolderPath has_any (MsStorePaths)))
+     | extend Http = parse_json(AdditionalFields)
+     | extend HuntLogic = case(
+         ActionType == "HttpConnectionInspected" and AdditionalFields contains "Win64; x64 AppleWebKit", "Vinci_Malformed_UserAgent_HTTP_Beacon",
+         RemoteIP in (IocIPs) or RemoteUrl has_any (IocDomains) or AdditionalFields has_any (IocDomains) or AdditionalFields contains "api.php?d5758ec1", "Vinci_IOC_C2_Connection",
+         "StoreApp_External_IP_Check_ipify (context)")
+     | project Timestamp, DeviceName, AccountName = InitiatingProcessAccountName, HuntLogic,
+               HuntObject = strcat(coalesce(RemoteUrl, tostring(Http.host), RemoteIP), " (", RemoteIP, ":", tostring(RemotePort), ")",
+                   iff(ActionType == "HttpConnectionInspected", strcat("\nURI: ", tostring(Http.method), " ", tostring(Http.uri), "\nUA: ", tostring(Http.user_agent)), ""),
+                   "\nProcess: ", InitiatingProcessFolderPath),
+               Leaf = strcat("→ ", coalesce(RemoteUrl, tostring(Http.host), RemoteIP), ":", tostring(RemotePort)), LeafCmd = ActionType, SHA256 = InitiatingProcessSHA256,
+               InitiatingProcessParentFileName, InitiatingProcessFileName, InitiatingProcessCommandLine),
+    (DeviceEvents
+     | where Timestamp > ago(LookBack)
+     | where ActionType == "DnsQueryResponse"
+     | where AdditionalFields has_any (IocDomains)
+     | extend Query = tolower(tostring(parse_json(AdditionalFields).DnsQueryString))
+     | where Query has_any (IocDomains)
+     | project Timestamp, DeviceName, AccountName = InitiatingProcessAccountName, HuntLogic = "Vinci_IOC_Domain_Resolution",
+               HuntObject = Query, Leaf = strcat("DNS: ", Query), LeafCmd = Query, SHA256 = InitiatingProcessSHA256,
+               InitiatingProcessParentFileName, InitiatingProcessFileName, InitiatingProcessCommandLine),
+    (UrlClickEvents
+     | where Timestamp > ago(LookBack)
+     | where Url has_any (IocDomains) or UrlChain has_any (IocDomains)
+     | project Timestamp, DeviceName = AccountUpn, AccountName = AccountUpn, HuntLogic = "Vinci_Lure_Or_C2_URL_Clicked",
+               HuntObject = strcat(Url, "\nClick: ", ActionType, iff(IsClickedThrough, " (clicked through)", ""), "\nMessageId: ", NetworkMessageId),
+               Leaf = strcat("Click: ", Url), LeafCmd = ActionType, SHA256 = "", InitiatingProcessParentFileName = "", InitiatingProcessFileName = Workload, InitiatingProcessCommandLine = "");
+let AllHits = materialize(
+    union isfuzzy=true ProcHits, FileHits, NetHits
+    | extend Rank = case(HuntLogic in (CriticalLogic), 1, HuntLogic endswith "(context)", 3, 2)
+    | extend ChainStage = case(
+        HuntLogic has_any ("Lure", "Clicked"), "1 Delivery",
+        HuntLogic has_any ("SetupAssistant", "StoreApp_Spawned", "ipify"), "2 Store App Backdoor",
+        HuntLogic has_any ("RAT_", "AMSI", "Rundll32", "Hash_Execution", "In_CommandLine"), "3 Stager / RAT Execution",
+        HuntLogic has "ScheduledTask", "4 Persistence",
+        "5 C2")
+    | extend ContextOnly = HuntLogic endswith "(context)");
+let PrimaryEntities = AllHits | where not(ContextOnly) | distinct DeviceName;
+let ChainCorrelation =
+    union
+    (AllHits | extend Win = bin(Timestamp, ChainWin)),
+    (AllHits | extend Win = bin(Timestamp + ChainWin / 2, ChainWin) - ChainWin / 2)
+    | summarize StageCount = dcount(ChainStage), StageSet = make_set(ChainStage, 10) by DeviceName, Win
+    | summarize arg_max(StageCount, StageSet) by DeviceName
+    | project DeviceName, ChainStageCount = StageCount, ChainStages = strcat_array(array_sort_asc(StageSet), " -> ");
+AllHits
+| where not(ContextOnly) or DeviceName in (PrimaryEntities)
+| lookup kind=leftouter ChainCorrelation on DeviceName
+| extend Rank = iff(ChainStageCount >= 3 and Rank > 1, Rank - 1, Rank)
+| extend Confidence = case(Rank == 1, "1 - Critical", Rank == 2, "2 - High", "3 - Context")
+| extend ProcessTree = strcat(coalesce(InitiatingProcessParentFileName, "-"), "\n\t└ ", coalesce(InitiatingProcessFileName, "-"), "\n\t\t└ ", coalesce(Leaf, "-"))
+| extend ProcessCommandLines = strcat(coalesce(InitiatingProcessCommandLine, "-"), "\n\t└ ", coalesce(LeafCmd, "-"))
+| summarize FirstSeenUtc = min(Timestamp), LastSeenUtc = max(Timestamp), EventCount = count(),
+            HuntObjectSet = make_set(HuntObject, 10), ProcessTreeSet = make_set(ProcessTree, 6), CommandLineSet = make_set(ProcessCommandLines, 6),
+            SHA256Set = make_set_if(SHA256, isnotempty(SHA256), 5)
+    by DeviceName, AccountName, Confidence, HuntLogic, ChainStage, ChainStageCount, ChainStages
+| extend HuntObject = strcat_array(HuntObjectSet, "\n"),
+         ProcessTrees = strcat_array(ProcessTreeSet, "\n"),
+         CommandLines = strcat_array(CommandLineSet, "\n"),
+         Details = strcat("Signal: ", HuntLogic, "\nStage: ", ChainStage, "\nChain on entity: ", tostring(ChainStageCount), " stages (", ChainStages, ")",
+                          "\nLast seen: ", ToLocal(LastSeenUtc), "\nEvents: ", tostring(EventCount)),
+         SHA256 = strcat_array(SHA256Set, "\n")
+| sort by ChainStageCount desc, Confidence asc, FirstSeenUtc desc
+| project FirstSeen = ToLocal(FirstSeenUtc), Entity = DeviceName, AccountName, Confidence, HuntLogic, ChainStages, HuntObject, ProcessTrees, CommandLines, Details, SHA256
