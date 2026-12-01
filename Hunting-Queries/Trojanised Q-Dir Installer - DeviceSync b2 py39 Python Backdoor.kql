@@ -1,0 +1,66 @@
+// Detection Name: TH - Trojanised Q-Dir Installer - DeviceSync b2 py39 Python Backdoor
+// Source: Aadvisory - trojanised Q-Dir installer (b2 py39 backdoor)
+// MITRE ATT&CK: T1204.002, T1059.006, T1140, T1036, T1071.001, T1571
+// Author: Aamir Muhammad
+let LookBack = 60d;
+let TZ = "Asia/Dubai";
+let ToLocal = (t:datetime) { format_datetime(datetime_utc_to_local(t, TZ), "yyyy-MM-dd HH:mm:ss") };
+let IocSHA256 = dynamic(["551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d", "2d382bd5998d06dc6a7ab111c077e4468c6d7694af94933f869976115f8e139c",
+    "40ef846a2ba6fa5b072d4314916a8dea6cc284244e53a14aa190f58342f85c46"]);
+let IocIPs = dynamic(["8.210.69.51"]);
+let IocTerms = dynamic(["py_client_b2_dll.py", "b2_py39_agent.7z", "8.210.69.51", "DeviceSync"]);
+let IocCmdRegex = @"(?i)(\\devicesync\\b2\\py39\\|py_client_b2_dll\.py|b2_py39_agent\.7z|8\.210\.69\.51)";
+let IocPathRegex = @"(?i)(\\programdata\\microsoft\\devicesync\\b2\\py39\\|\\windows\\temp\\b2_py39_agent\.7z$|\\py_client_b2_dll\.py$)";
+let QDirDecoyRegex = @"(?i)\\users\\public\\[^\\]*q-?dir[^\\]*\.exe$";
+let ProcHits = DeviceProcessEvents
+| where Timestamp > ago(LookBack)
+| where SHA256 in~ (IocSHA256) or InitiatingProcessSHA256 in~ (IocSHA256)
+    or ProcessCommandLine has_any (IocTerms) or FolderPath has "DeviceSync"
+    or FileName in~ ("python.exe", "pythonw.exe", "7zr.exe") or ProcessVersionInfoOriginalFileName in~ ("python.exe", "pythonw.exe", "7zr.exe")
+    or (FolderPath has @"\Users\Public\" and FileName has "dir")
+| extend HuntLogic = case(
+    SHA256 in~ (IocSHA256) or InitiatingProcessSHA256 in~ (IocSHA256), "B2Py39_IOC_Hash_Match",
+    ProcessCommandLine matches regex IocCmdRegex, "B2Py39_IOC_CommandLine_Match",
+    FolderPath matches regex IocPathRegex, "B2Py39_IOC_File_Artifact",
+    (FileName in~ ("python.exe", "pythonw.exe") or ProcessVersionInfoOriginalFileName in~ ("python.exe", "pythonw.exe")) and FolderPath has @"\ProgramData\Microsoft\", "Python_Running_From_ProgramData_Microsoft",
+    (FileName =~ "7zr.exe" or ProcessVersionInfoOriginalFileName =~ "7zr.exe") and FolderPath has @"\Windows\Temp\", "7zr_Extraction_From_Windows_Temp",
+    FolderPath matches regex QDirDecoyRegex, "QDir_Decoy_Installer_From_Users_Public",
+    "")
+| where isnotempty(HuntLogic)
+| project Timestamp, DeviceName, AccountName, HuntLogic, HuntObject = strcat(FolderPath, "\n", ProcessCommandLine), Leaf = FileName, LeafCmd = ProcessCommandLine, SHA256,
+    InitiatingProcessParentFileName, InitiatingProcessFileName, InitiatingProcessCommandLine;
+let FileHits = DeviceFileEvents
+| where Timestamp > ago(LookBack)
+| where ActionType in ("FileCreated", "FileRenamed", "FileModified")
+| where SHA256 in~ (IocSHA256) or FolderPath has "DeviceSync" or FileName in~ ("b2_py39_agent.7z", "check_deps.py", "py_client_b2_dll.py")
+| extend HuntLogic = case(
+    SHA256 in~ (IocSHA256), "B2Py39_IOC_Hash_Match",
+    FolderPath matches regex IocPathRegex, "B2Py39_IOC_File_Artifact",
+    "")
+| where isnotempty(HuntLogic)
+| project Timestamp, DeviceName, AccountName = InitiatingProcessAccountName, HuntLogic, HuntObject = strcat(ActionType, ": ", FolderPath, "\n", SHA256),
+    Leaf = strcat("Write: ", FileName), LeafCmd = FolderPath, SHA256, InitiatingProcessParentFileName, InitiatingProcessFileName, InitiatingProcessCommandLine;
+let NetHits = DeviceNetworkEvents
+| where Timestamp > ago(LookBack)
+| extend RemoteIP = replace_string(RemoteIP, "::ffff:", "")
+| where RemoteIP in (IocIPs) or (RemotePort == 9876 and RemoteIPType == "Public" and ActionType in ("ConnectionSuccess", "ConnectionAttempt", "ConnectionRequest"))
+| extend HuntLogic = iff(RemoteIP in (IocIPs), "B2Py39_IOC_C2_IP_Connection", "Outbound_Connection_Port_9876")
+| project Timestamp, DeviceName, AccountName = InitiatingProcessAccountName, HuntLogic,
+    HuntObject = strcat(RemoteIP, ":", tostring(RemotePort), " (", ActionType, ")\nProcess: ", InitiatingProcessFolderPath),
+    Leaf = strcat("→ ", RemoteIP, ":", tostring(RemotePort)), LeafCmd = ActionType, SHA256 = InitiatingProcessSHA256,
+    InitiatingProcessParentFileName, InitiatingProcessFileName, InitiatingProcessCommandLine;
+union isfuzzy=true ProcHits, FileHits, NetHits
+| extend Severity = case(HuntLogic startswith "B2Py39_IOC", "1 - Critical", HuntLogic == "Outbound_Connection_Port_9876", "3 - Medium", "2 - High")
+| extend ProcessTree = strcat(coalesce(InitiatingProcessParentFileName, "-"), "\n\t└ ", coalesce(InitiatingProcessFileName, "-"), "\n\t\t└ ", coalesce(Leaf, "-"))
+| extend ProcessCommandLines = strcat(coalesce(InitiatingProcessCommandLine, "-"), "\n\t└ ", coalesce(LeafCmd, "-"))
+| summarize FirstSeenUtc = min(Timestamp), LastSeenUtc = max(Timestamp), EventCount = count(),
+            HuntObjectSet = make_set(HuntObject, 10), ProcessTreeSet = make_set(ProcessTree, 6), CommandLineSet = make_set(ProcessCommandLines, 6),
+            SHA256Set = make_set_if(SHA256, isnotempty(SHA256), 5)
+    by DeviceName, AccountName, Severity, HuntLogic
+| extend HuntObject = strcat_array(HuntObjectSet, "\n"),
+         ProcessTrees = strcat_array(ProcessTreeSet, "\n"),
+         CommandLines = strcat_array(CommandLineSet, "\n"),
+         Details = strcat("Signal: ", HuntLogic, "\nLast seen: ", ToLocal(LastSeenUtc), "\nEvents: ", tostring(EventCount)),
+         SHA256 = strcat_array(SHA256Set, "\n")
+| sort by Severity asc, FirstSeenUtc desc
+| project FirstSeen = ToLocal(FirstSeenUtc), DeviceName, AccountName, Severity, HuntLogic, HuntObject, ProcessTrees, CommandLines, Details, SHA256
