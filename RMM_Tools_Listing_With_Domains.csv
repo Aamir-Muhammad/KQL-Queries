@@ -1,0 +1,1702 @@
+Tool Name,Executable Name(s),Process Name(s),Common Domains Contacted
+247ithelp.com (ConnectWise),NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,247ithelp.com
+Absolute (Computrace),ctes.exe,ctes,search.namequery.com
+Absolute (Computrace),ctes.exe,ctes,server.absolute.com
+Absolute (Computrace),cteshostsvc.exe,cteshostsvc,search.namequery.com
+Absolute (Computrace),cteshostsvc.exe,cteshostsvc,server.absolute.com
+Absolute (Computrace),ctespersitence.exe,ctespersitence,search.namequery.com
+Absolute (Computrace),ctespersitence.exe,ctespersitence,server.absolute.com
+Absolute (Computrace),rpcld.exe,rpcld,search.namequery.com
+Absolute (Computrace),rpcld.exe,rpcld,server.absolute.com
+Absolute (Computrace),rpcnet.exe,rpcnet,search.namequery.com
+Absolute (Computrace),rpcnet.exe,rpcnet,server.absolute.com
+Access Remote PC,rpcgrab.exe,rpcgrab,NotAvailableDummyValueVlogicK
+Access Remote PC,rpcsetup.exe,rpcsetup,NotAvailableDummyValueVlogicK
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectAgent.exe,AcronisCyberProtectConnectAgent,cloud.acronis.com
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectAgent.exe,AcronisCyberProtectConnectAgent,gw.remotix.com
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectAgent.exe,AcronisCyberProtectConnectAgent,connect.acronis.com
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectAgent.exe,AcronisCyberProtectConnectAgent,agents-cloud.acronis.com
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectQuickAssist*.exe,AcronisCyberProtectConnectQuickAssist*,cloud.acronis.com
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectQuickAssist*.exe,AcronisCyberProtectConnectQuickAssist*,gw.remotix.com
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectQuickAssist*.exe,AcronisCyberProtectConnectQuickAssist*,connect.acronis.com
+Acronis Cyber Protect (Remotix),AcronisCyberProtectConnectQuickAssist*.exe,AcronisCyberProtectConnectQuickAssist*,agents-cloud.acronis.com
+Action1,Action1Agent.exe,Action1Agent,action1.com
+Action1,Action1Agent.exe,Action1Agent,a1-backend-packages.s3.amazonaws.com
+Action1,action1_connector.exe,action1_connector,action1.com
+Action1,action1_connector.exe,action1_connector,a1-backend-packages.s3.amazonaws.com
+Addigy,Addigy,Addigy,addigy.com
+Addigy,Addigy,Addigy,prod.addigy.com
+Addigy,Addigy,Addigy,grtmprod.addigy.com
+Addigy,Addigy,Addigy,agents.addigy.com
+Adobe Connect,ConnectAppSetup*.exe,ConnectAppSetup*,adobeconnect.com
+Adobe Connect,ConnectDetector.exe,ConnectDetector,adobeconnect.com
+Adobe Connect,ConnectShellSetup*.exe,ConnectShellSetup*,adobeconnect.com
+AeroAdmin,AeroAdmin.exe,AeroAdmin,aeroadmin.com
+AeroAdmin,AeroAdmin.exe,AeroAdmin,auth.aeroadmin.com
+AliWangWang-remote-control,alitask.exe,alitask,wangwang.taobao.com
+Alpemix,Alpemix.exe,Alpemix,alpemix.com
+Alpemix,Alpemix.exe,Alpemix,teknopars.com
+Alpemix,AlpemixService.exe,AlpemixService,alpemix.com
+Alpemix,AlpemixService.exe,AlpemixService,teknopars.com
+Ammyy Admin,AA_v3.exe,AA_v3,ammyy.com
+Ammyy Admin,AA_v3.exe,AA_v3,136.243.104.235
+Ammyy Admin,AA_v3.exe,AA_v3,136.243.104.242
+Ammyy Admin,AA_v3.exe,AA_v3,136.243.18.122
+Ammyy Admin,AA_*.exe,AA_*,ammyy.com
+Ammyy Admin,AA_*.exe,AA_*,136.243.104.235
+Ammyy Admin,AA_*.exe,AA_*,136.243.104.242
+Ammyy Admin,AA_*.exe,AA_*,136.243.18.122
+Ammyy Admin,aa_v*.exe,aa_v*,ammyy.com
+Ammyy Admin,aa_v*.exe,aa_v*,136.243.104.235
+Ammyy Admin,aa_v*.exe,aa_v*,136.243.104.242
+Ammyy Admin,aa_v*.exe,aa_v*,136.243.18.122
+Ammyy Admin,AMMYY_Admin.exe,AMMYY_Admin,ammyy.com
+Ammyy Admin,AMMYY_Admin.exe,AMMYY_Admin,136.243.104.235
+Ammyy Admin,AMMYY_Admin.exe,AMMYY_Admin,136.243.104.242
+Ammyy Admin,AMMYY_Admin.exe,AMMYY_Admin,136.243.18.122
+Any Support,ManualLauncher.exe,ManualLauncher,anysupport.net
+AnyDesk,AnyDesk.exe,AnyDesk,anydesk.com
+AnyDesk,AnyDesk.exe,AnyDesk,boot.net.anydesk.com
+AnyDesk,AnyDesk.exe,AnyDesk,net.anydesk.com
+Anyplace Control,apc_admin.exe,apc_admin,anyplace-control.com
+Anyplace Control,apc_host.exe,apc_host,anyplace-control.com
+AnyViewer,AnyViewer.exe,AnyViewer,anyviewer.com
+AnyViewer,AnyViewer.exe,AnyViewer,aomeisoftware.com
+Aspia,aspia_client.exe,aspia_client,NotAvailableDummyValueVlogicK
+Atera Agent,AteraAgent.exe,AteraAgent,atera.com
+Atera Agent,AteraAgent.exe,AteraAgent,pubsub.atera.com
+Atera Agent,AteraAgent.exe,AteraAgent,agentreporting.atera.com
+Atera Agent,AteraAgent.exe,AteraAgent,getalphacontrol.com
+Atera Agent,AteraAgent.exe,AteraAgent,app.atera.com
+Atera Agent,AteraAgent.exe,AteraAgent,agenthb.atera.com
+Atera Agent,AteraAgent.exe,AteraAgent,packagesstore.blob.core.windows.net
+Atera Agent,AteraAgent.exe,AteraAgent,agent-api.atera.com
+Atera Agent,AteraAgent.exe,AteraAgent,agentreportingstore.blob.core.windows.net
+Atera Agent,AteraAgent.exe,AteraAgent,atera-agent-heartbeat.servicebus.windows.net
+Atera Agent,AteraAgent.exe,AteraAgent,ps.atera.com
+Atera Agent,AteraAgent.exe,AteraAgent,atera.pubnubapi.com
+Atera Agent,AteraAgent.exe,AteraAgent,appcdn.atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,pubsub.atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,agentreporting.atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,getalphacontrol.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,app.atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,agenthb.atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,packagesstore.blob.core.windows.net
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,agent-api.atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,agentreportingstore.blob.core.windows.net
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,atera-agent-heartbeat.servicebus.windows.net
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,ps.atera.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,atera.pubnubapi.com
+Atera Agent,agentpackagenetworkdiscovery.exe,agentpackagenetworkdiscovery,appcdn.atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,pubsub.atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,agentreporting.atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,getalphacontrol.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,app.atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,agenthb.atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,packagesstore.blob.core.windows.net
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,agent-api.atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,agentreportingstore.blob.core.windows.net
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,atera-agent-heartbeat.servicebus.windows.net
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,ps.atera.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,atera.pubnubapi.com
+Atera Agent,agentpackagetaskscheduler.exe,agentpackagetaskscheduler,appcdn.atera.com
+Atera Agent,atera_agent.exe,atera_agent,atera.com
+Atera Agent,atera_agent.exe,atera_agent,pubsub.atera.com
+Atera Agent,atera_agent.exe,atera_agent,agentreporting.atera.com
+Atera Agent,atera_agent.exe,atera_agent,getalphacontrol.com
+Atera Agent,atera_agent.exe,atera_agent,app.atera.com
+Atera Agent,atera_agent.exe,atera_agent,agenthb.atera.com
+Atera Agent,atera_agent.exe,atera_agent,packagesstore.blob.core.windows.net
+Atera Agent,atera_agent.exe,atera_agent,agent-api.atera.com
+Atera Agent,atera_agent.exe,atera_agent,agentreportingstore.blob.core.windows.net
+Atera Agent,atera_agent.exe,atera_agent,atera-agent-heartbeat.servicebus.windows.net
+Atera Agent,atera_agent.exe,atera_agent,ps.atera.com
+Atera Agent,atera_agent.exe,atera_agent,atera.pubnubapi.com
+Atera Agent,atera_agent.exe,atera_agent,appcdn.atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,pubsub.atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,agentreporting.atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,getalphacontrol.com
+Atera Agent,syncrosetup.exe,syncrosetup,app.atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,agenthb.atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,packagesstore.blob.core.windows.net
+Atera Agent,syncrosetup.exe,syncrosetup,agent-api.atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,agentreportingstore.blob.core.windows.net
+Atera Agent,syncrosetup.exe,syncrosetup,atera-agent-heartbeat.servicebus.windows.net
+Atera Agent,syncrosetup.exe,syncrosetup,ps.atera.com
+Atera Agent,syncrosetup.exe,syncrosetup,atera.pubnubapi.com
+Atera Agent,syncrosetup.exe,syncrosetup,appcdn.atera.com
+Auvik,Auvik,Auvik,auvik.com
+Auvik,Auvik,Auvik,my.auvik.com
+Auvik,auvik.agent.exe,auvik.agent,auvik.com
+Auvik,auvik.agent.exe,auvik.agent,my.auvik.com
+Auvik,auvik.engine.exe,auvik.engine,auvik.com
+Auvik,auvik.engine.exe,auvik.engine,my.auvik.com
+AweSun,AweSun.exe,AweSun,aweray.com
+AweSun,AweSun.exe,AweSun,aweray.net
+AweSun,AweSun.exe,AweSun,client-api.aweray.com
+AweSun,AweSun.exe,AweSun,asapi.aweray.net
+AweSun,aweray_remote*.exe,aweray_remote*,aweray.com
+AweSun,aweray_remote*.exe,aweray_remote*,aweray.net
+AweSun,aweray_remote*.exe,aweray_remote*,client-api.aweray.com
+AweSun,aweray_remote*.exe,aweray_remote*,asapi.aweray.net
+baramundi Management Suite,bma.exe,bma,NotAvailableDummyValueVlogicK
+Barracuda RMM (Managed Workplace),MWAgent.exe,MWAgent,islonline.net
+Barracuda RMM (Managed Workplace),MWAgent.exe,MWAgent,rmm.barracudamsp.com
+Barracuda RMM (Managed Workplace),MWAgent.exe,MWAgent,barracudamsp.com
+BeamYourScreen,BYS.exe,BYS,beamyourscreen.com
+BeamYourScreen,beamyourscreen.exe,beamyourscreen,beamyourscreen.com
+BeamYourScreen,beamyourscreen-host.exe,beamyourscreen-host,beamyourscreen.com
+BeAnywhere,BASupSrvc.exe,BASupSrvc,beanywhere.com
+BeAnywhere,BASupSrvc.exe,BASupSrvc,beanywhere.en.uptodown.com
+BeAnywhere,BASupAppElev.exe,BASupAppElev,beanywhere.com
+BeAnywhere,BASupAppElev.exe,BASupAppElev,beanywhere.en.uptodown.com
+BeAnywhere,BASupAppSrvc.exe,BASupAppSrvc,beanywhere.com
+BeAnywhere,BASupAppSrvc.exe,BASupAppSrvc,beanywhere.en.uptodown.com
+BeAnywhere,basupsrvcupdate.exe,basupsrvcupdate,beanywhere.com
+BeAnywhere,basupsrvcupdate.exe,basupsrvcupdate,beanywhere.en.uptodown.com
+BeAnywhere,BASupSysInf.exe,BASupSysInf,beanywhere.com
+BeAnywhere,BASupSysInf.exe,BASupSysInf,beanywhere.en.uptodown.com
+BeAnywhere,TakeControl.exe,TakeControl,beanywhere.com
+BeAnywhere,TakeControl.exe,TakeControl,beanywhere.en.uptodown.com
+BeInSync,Beinsync*.exe,Beinsync*,beinsync.net
+BeInSync,Beinsync*.exe,Beinsync*,beinsync.com
+BeyondTrust (Bomgar),Bomgar-scc.exe,Bomgar-scc,bomgar.com
+BeyondTrust (Bomgar),Bomgar-scc.exe,Bomgar-scc,beyondtrustcloud.com
+BeyondTrust (Bomgar),Bomgar-scc.exe,Bomgar-scc,bomgarcloud.com
+BeyondTrust (Bomgar),bomgar-rep.exe,bomgar-rep,bomgar.com
+BeyondTrust (Bomgar),bomgar-rep.exe,bomgar-rep,beyondtrustcloud.com
+BeyondTrust (Bomgar),bomgar-rep.exe,bomgar-rep,bomgarcloud.com
+BeyondTrust (Bomgar),bomgar-pac-*.exe,bomgar-pac-*,bomgar.com
+BeyondTrust (Bomgar),bomgar-pac-*.exe,bomgar-pac-*,beyondtrustcloud.com
+BeyondTrust (Bomgar),bomgar-pac-*.exe,bomgar-pac-*,bomgarcloud.com
+BeyondTrust (Bomgar),bomgar-pac.exe,bomgar-pac,bomgar.com
+BeyondTrust (Bomgar),bomgar-pac.exe,bomgar-pac,beyondtrustcloud.com
+BeyondTrust (Bomgar),bomgar-pac.exe,bomgar-pac,bomgarcloud.com
+BeyondTrust (Bomgar),bomgar-rdp.exe,bomgar-rdp,bomgar.com
+BeyondTrust (Bomgar),bomgar-rdp.exe,bomgar-rdp,beyondtrustcloud.com
+BeyondTrust (Bomgar),bomgar-rdp.exe,bomgar-rdp,bomgarcloud.com
+BeyondTrust (Bomgar),bomgar-scc-*.exe,bomgar-scc-*,bomgar.com
+BeyondTrust (Bomgar),bomgar-scc-*.exe,bomgar-scc-*,beyondtrustcloud.com
+BeyondTrust (Bomgar),bomgar-scc-*.exe,bomgar-scc-*,bomgarcloud.com
+Bitvise SSH Client,bvsshclient-inst.exe,bvsshclient-inst,NotAvailableDummyValueVlogicK
+Bitvise SSH Client,bvsshserver-inst.exe,bvsshserver-inst,NotAvailableDummyValueVlogicK
+Bluetrait,Bluetrait MSP Agent.exe,Bluetrait MSP Agent,bluetrait.io
+BreezeRMM,breeze-agent.exe,breeze-agent,NotAvailableDummyValueVlogicK
+Centurion,ctiserv.exe,ctiserv,centuriontech.com
+Chrome Remote Desktop,remoting_host.exe,remoting_host,remotedesktop.google.com
+Chrome Remote Desktop,remoting_host.exe,remoting_host,remotedesktop-pa.googleapis.com
+Chrome Remote Desktop,remote_host.exe,remote_host,remotedesktop.google.com
+Chrome Remote Desktop,remote_host.exe,remote_host,remotedesktop-pa.googleapis.com
+CloudFlare Tunnel,cloudflared.exe,cloudflared,NotAvailableDummyValueVlogicK
+Command Exec (PsExec-Like),csexec.exe,csexec,NotAvailableDummyValueVlogicK
+ConnectWise Control (ScreenConnect),ScreenConnect.Client.exe,ScreenConnect.Client,screenconnect.com
+ConnectWise Control (ScreenConnect),ScreenConnect.Client.exe,ScreenConnect.Client,live.screenconnect.com
+ConnectWise Control (ScreenConnect),ScreenConnect.Client.exe,ScreenConnect.Client,control.connectwise.com
+ConnectWise Control (ScreenConnect),connectwisechat-customer.exe,connectwisechat-customer,screenconnect.com
+ConnectWise Control (ScreenConnect),connectwisechat-customer.exe,connectwisechat-customer,live.screenconnect.com
+ConnectWise Control (ScreenConnect),connectwisechat-customer.exe,connectwisechat-customer,control.connectwise.com
+ConnectWise Control (ScreenConnect),connectwisecontrol.client.exe,connectwisecontrol.client,screenconnect.com
+ConnectWise Control (ScreenConnect),connectwisecontrol.client.exe,connectwisecontrol.client,live.screenconnect.com
+ConnectWise Control (ScreenConnect),connectwisecontrol.client.exe,connectwisecontrol.client,control.connectwise.com
+ConnectWise Control (ScreenConnect),connectwise*.exe,connectwise*,screenconnect.com
+ConnectWise Control (ScreenConnect),connectwise*.exe,connectwise*,live.screenconnect.com
+ConnectWise Control (ScreenConnect),connectwise*.exe,connectwise*,control.connectwise.com
+ConnectWise Control (ScreenConnect),ConnectWiseControl*.exe,ConnectWiseControl*,screenconnect.com
+ConnectWise Control (ScreenConnect),ConnectWiseControl*.exe,ConnectWiseControl*,live.screenconnect.com
+ConnectWise Control (ScreenConnect),ConnectWiseControl*.exe,ConnectWiseControl*,control.connectwise.com
+ConnectWise Control (ScreenConnect),Remote Workforce Client.exe,Remote Workforce Client,screenconnect.com
+ConnectWise Control (ScreenConnect),Remote Workforce Client.exe,Remote Workforce Client,live.screenconnect.com
+ConnectWise Control (ScreenConnect),Remote Workforce Client.exe,Remote Workforce Client,control.connectwise.com
+ConnectWise Control (ScreenConnect),screenconnect*.exe,screenconnect*,screenconnect.com
+ConnectWise Control (ScreenConnect),screenconnect*.exe,screenconnect*,live.screenconnect.com
+ConnectWise Control (ScreenConnect),screenconnect*.exe,screenconnect*,control.connectwise.com
+ConnectWise Control (ScreenConnect),screenconnect.clientservice.exe,screenconnect.clientservice,screenconnect.com
+ConnectWise Control (ScreenConnect),screenconnect.clientservice.exe,screenconnect.clientservice,live.screenconnect.com
+ConnectWise Control (ScreenConnect),screenconnect.clientservice.exe,screenconnect.clientservice,control.connectwise.com
+ConnectWise Control (ScreenConnect),screenconnect.windowsclient.exe,screenconnect.windowsclient,screenconnect.com
+ConnectWise Control (ScreenConnect),screenconnect.windowsclient.exe,screenconnect.windowsclient,live.screenconnect.com
+ConnectWise Control (ScreenConnect),screenconnect.windowsclient.exe,screenconnect.windowsclient,control.connectwise.com
+Controlio,bbl.exe,bbl,NotAvailableDummyValueVlogicK
+Controlio,wec_launcher_*_.exe,wec_launcher_*_,NotAvailableDummyValueVlogicK
+Controlio,weCliboardListener.exe,weCliboardListener,NotAvailableDummyValueVlogicK
+Controlio,weInstSvc.exe,weInstSvc,NotAvailableDummyValueVlogicK
+Controlio,wemonc.exe,wemonc,NotAvailableDummyValueVlogicK
+Controlio,weprtct.exe,weprtct,NotAvailableDummyValueVlogicK
+Controlio,wesvc.exe,wesvc,NotAvailableDummyValueVlogicK
+ControlR,ControlR.Agent.Installer.exe,ControlR.Agent.Installer,NotAvailableDummyValueVlogicK
+CrossLoop,CrossLoopConnect.exe,CrossLoopConnect,crossloop.com
+CrossLoop,CrossLoopConnect.exe,CrossLoopConnect,crossloop.en.softonic.com
+CrossLoop,crossloopservice.exe,crossloopservice,crossloop.com
+CrossLoop,crossloopservice.exe,crossloopservice,crossloop.en.softonic.com
+CrossLoop,WinVNCStub.exe,WinVNCStub,crossloop.com
+CrossLoop,WinVNCStub.exe,WinVNCStub,crossloop.en.softonic.com
+CrossTec,CrossTecRemote.exe,CrossTecRemote,crosstecsoftware.com
+CrossTec,PCIVIDEO.exe,PCIVIDEO,crosstecsoftware.com
+CrossTec,supporttool.exe,supporttool,crosstecsoftware.com
+DameWare,DWRCS.exe,DWRCS,dameware.com
+DameWare,DWRCSMS.exe,DWRCSMS,dameware.com
+DameWare,DameWare Mini Remote Control*.exe,DameWare Mini Remote Control*,dameware.com
+DameWare,DameWare Remote Support.exe,DameWare Remote Support,dameware.com
+DameWare,DNTU.exe,DNTU,dameware.com
+DameWare,dntus*.exe,dntus*,dameware.com
+DameWare,dwrcst.exe,dwrcst,dameware.com
+DameWare,SolarWinds-Dameware-DRS*.exe,SolarWinds-Dameware-DRS*,dameware.com
+DameWare,SolarWinds-Dameware-MRC*.exe,SolarWinds-Dameware-MRC*,dameware.com
+Dataplicity,dataplicity,dataplicity,NotAvailableDummyValueVlogicK
+Datto RMM,CagService.exe,CagService,dattobackup.com
+Datto RMM,CagService.exe,CagService,rmm.datto.com
+Datto RMM,CagService.exe,CagService,cc.centrastage.net
+Datto RMM,AEMAgent.exe,AEMAgent,dattobackup.com
+Datto RMM,AEMAgent.exe,AEMAgent,rmm.datto.com
+Datto RMM,AEMAgent.exe,AEMAgent,cc.centrastage.net
+DeskDay,ultimate_*.exe,ultimate_*,deskday.ai
+DeskDay,ultimate_*.exe,ultimate_*,app.deskday.ai
+DeskShare,DSGuest.exe,DSGuest,NotAvailableDummyValueVlogicK
+DeskShare,TeamTaskManager.exe,TeamTaskManager,NotAvailableDummyValueVlogicK
+DesktopNow,DesktopNow.exe,DesktopNow,nchsoftware.com
+DesktopNow,DesktopNow.exe,DesktopNow,nchuser.com
+Distant Desktop,DistantDesktop.exe,DistantDesktop,distantdesktop.com
+Distant Desktop,DistantDesktop.exe,DistantDesktop,signalserver.xyz
+Distant Desktop,ddsystem.exe,ddsystem,distantdesktop.com
+Distant Desktop,ddsystem.exe,ddsystem,signalserver.xyz
+Distant Desktop,distant-desktop.exe,distant-desktop,distantdesktop.com
+Distant Desktop,distant-desktop.exe,distant-desktop,signalserver.xyz
+Domotz,DomotzAgent.exe,DomotzAgent,domotz.com
+Domotz,DomotzAgent.exe,DomotzAgent,domotz.co
+Domotz,DomotzAgent.exe,DomotzAgent,cell-1.domotz.com
+Domotz,Domotz Pro Desktop App Setup*.exe,Domotz Pro Desktop App Setup*,domotz.com
+Domotz,Domotz Pro Desktop App Setup*.exe,Domotz Pro Desktop App Setup*,domotz.co
+Domotz,Domotz Pro Desktop App Setup*.exe,Domotz Pro Desktop App Setup*,cell-1.domotz.com
+Domotz,Domotz Pro Desktop App.exe,Domotz Pro Desktop App,domotz.com
+Domotz,Domotz Pro Desktop App.exe,Domotz Pro Desktop App,domotz.co
+Domotz,Domotz Pro Desktop App.exe,Domotz Pro Desktop App,cell-1.domotz.com
+Domotz,domotz*.exe,domotz*,domotz.com
+Domotz,domotz*.exe,domotz*,domotz.co
+Domotz,domotz*.exe,domotz*,cell-1.domotz.com
+Domotz,domotz.exe,domotz,domotz.com
+Domotz,domotz.exe,domotz,domotz.co
+Domotz,domotz.exe,domotz,cell-1.domotz.com
+Domotz,domotz_bash.exe,domotz_bash,domotz.com
+Domotz,domotz_bash.exe,domotz_bash,domotz.co
+Domotz,domotz_bash.exe,domotz_bash,cell-1.domotz.com
+Domotz,domotz-windows*.exe,domotz-windows*,domotz.com
+Domotz,domotz-windows*.exe,domotz-windows*,domotz.co
+Domotz,domotz-windows*.exe,domotz-windows*,cell-1.domotz.com
+DragonDisk,dragondisk.exe,dragondisk,NotAvailableDummyValueVlogicK
+Duet Display,duet.exe,duet,NotAvailableDummyValueVlogicK
+Duet Display,DuetDisp.exe,DuetDisp,NotAvailableDummyValueVlogicK
+Duet Display,DuetSetup.exe,DuetSetup,NotAvailableDummyValueVlogicK
+Duplicati,duplicati.server.exe,duplicati.server,NotAvailableDummyValueVlogicK
+DWService,dwagent.exe,dwagent,dwservice.net
+DWService,dwaglnc.exe,dwaglnc,dwservice.net
+DWService,dwagsvc.exe,dwagsvc,dwservice.net
+Echoware,echoserver*.exe,echoserver*,NotAvailableDummyValueVlogicK
+EHorus,ehorusclientctl.exe,ehorusclientctl,ehorus.com
+EHorus,ehorusclientctl.exe,ehorusclientctl,portal.ehorus.com
+EHorus,ehorus_cmd.exe,ehorus_cmd,ehorus.com
+EHorus,ehorus_cmd.exe,ehorus_cmd,portal.ehorus.com
+EHorus,ehorus_launcher.exe,ehorus_launcher,ehorus.com
+EHorus,ehorus_launcher.exe,ehorus_launcher,portal.ehorus.com
+EHorus,ehorus_uit.exe,ehorus_uit,ehorus.com
+EHorus,ehorus_uit.exe,ehorus_uit,portal.ehorus.com
+EHorus,ehorus standalone.exe,ehorus standalone,ehorus.com
+EHorus,ehorus standalone.exe,ehorus standalone,portal.ehorus.com
+EHorus,ehorus_agent.exe,ehorus_agent,ehorus.com
+EHorus,ehorus_agent.exe,ehorus_agent,portal.ehorus.com
+ElectricAI,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,electric.ai
+EMCO Remote Console,remoteconsole.exe,remoteconsole,emcosoftware.com
+Encapto,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,encapto.com
+Ericom AccessNow,accessserver*.exe,accessserver*,ericom.com
+Ericom AccessNow,accessserver.exe,accessserver,ericom.com
+Ericom Connect,EricomConnectRemoteHost*.exe,EricomConnectRemoteHost*,ericom.com
+Ericom Connect,ericomconnnectconfigurationtool.exe,ericomconnnectconfigurationtool,ericom.com
+ESET Remote Administrator,einstaller.exe,einstaller,NotAvailableDummyValueVlogicK
+ESET Remote Administrator,ERAAgent.exe,ERAAgent,NotAvailableDummyValueVlogicK
+ESET Remote Administrator,eratool.exe,eratool,NotAvailableDummyValueVlogicK
+ESET Remote Administrator,ezhelp*.exe,ezhelp*,NotAvailableDummyValueVlogicK
+ExtraPuTTY,ExtraPuTTY-*-2016-01-28-installer.exe,ExtraPuTTY-*-2016-01-28-installer,NotAvailableDummyValueVlogicK
+ExtraPuTTY,extraputty-0.30-2016-01-28-installer.exe,extraputty-0.30-2016-01-28-installer,NotAvailableDummyValueVlogicK
+ezHelp,ezhelpclient.exe,ezhelpclient,ezhelp.co.kr
+ezHelp,ezhelpclientmanager.exe,ezhelpclientmanager,ezhelp.co.kr
+ezHelp,ezHelpManager.exe,ezHelpManager,ezhelp.co.kr
+Faronics Core,CoreAgentService.exe,CoreAgentService,NotAvailableDummyValueVlogicK
+Faronics Core,FaronicsCoreAgent.exe,FaronicsCoreAgent,NotAvailableDummyValueVlogicK
+Faronics Deep Freeze,DFC.exe,DFC,NotAvailableDummyValueVlogicK
+Faronics Deep Freeze,DFInst.exe,DFInst,NotAvailableDummyValueVlogicK
+Faronics Deep Freeze,DFServ.exe,DFServ,NotAvailableDummyValueVlogicK
+Faronics Deep Freeze,DFServEx.exe,DFServEx,NotAvailableDummyValueVlogicK
+Faronics Deep Freeze,DFStd.exe,DFStd,NotAvailableDummyValueVlogicK
+Faronics Deep Freeze,DFStdInstall.exe,DFStdInstall,NotAvailableDummyValueVlogicK
+Faronics Deep Freeze,DFWks.exe,DFWks,NotAvailableDummyValueVlogicK
+Faronics Deploy,CloudWksInstall.exe,CloudWksInstall,NotAvailableDummyValueVlogicK
+Faronics Deploy,FaronicsDeployAgent.exe,FaronicsDeployAgent,NotAvailableDummyValueVlogicK
+Faronics Deploy,FaronicsSA.exe,FaronicsSA,NotAvailableDummyValueVlogicK
+Faronics Deploy,FRCServer.exe,FRCServer,NotAvailableDummyValueVlogicK
+Faronics Deploy,FSSInstaller.exe,FSSInstaller,NotAvailableDummyValueVlogicK
+Faronics Deploy,FWA_UI_Agent.exe,FWA_UI_Agent,NotAvailableDummyValueVlogicK
+Faronics Deploy,FWAService.exe,FWAService,NotAvailableDummyValueVlogicK
+Faronics Deploy,FWAWebInstaller_*.exe,FWAWebInstaller_*,NotAvailableDummyValueVlogicK
+Faronics Deploy,MigrationHelper_*.exe,MigrationHelper_*,NotAvailableDummyValueVlogicK
+Faronics Deploy,ModulesUpgradeMgr.exe,ModulesUpgradeMgr,NotAvailableDummyValueVlogicK
+Faronics Deploy,NotificationHelper.exe,NotificationHelper,NotAvailableDummyValueVlogicK
+Faronics Deploy,UserNotificationHelper.exe,UserNotificationHelper,NotAvailableDummyValueVlogicK
+Faronics Insight,FIStudentAgent.exe,FIStudentAgent,NotAvailableDummyValueVlogicK
+Faronics Insight,FIStudentSvc.exe,FIStudentSvc,NotAvailableDummyValueVlogicK
+Faronics Insight,FIStudentUI.exe,FIStudentUI,NotAvailableDummyValueVlogicK
+Faronics Insight,InsightInstaller.exe,InsightInstaller,NotAvailableDummyValueVlogicK
+Faronics Insight,InsightInstallerStudent.exe,InsightInstallerStudent,NotAvailableDummyValueVlogicK
+Faronics Insight,InsightInstallerTeacher.exe,InsightInstallerTeacher,NotAvailableDummyValueVlogicK
+Faronics Insight,STAHelper.exe,STAHelper,NotAvailableDummyValueVlogicK
+Faronics Insight,StudentSvc.exe,StudentSvc,NotAvailableDummyValueVlogicK
+FastViewer,fastclient.exe,fastclient,fastviewer.com
+FastViewer,fastmaster.exe,fastmaster,fastviewer.com
+FastViewer,FastViewer.exe,FastViewer,fastviewer.com
+FixMe.it,FixMeit Client.exe,FixMeit Client,fixme.it
+FixMe.it,FixMeit Client.exe,FixMeit Client,techinline.net
+FixMe.it,FixMeit Client.exe,FixMeit Client,set.me
+FixMe.it,FixMeit Client.exe,FixMeit Client,setme.net
+FixMe.it,FixMeit Expert Setup.exe,FixMeit Expert Setup,fixme.it
+FixMe.it,FixMeit Expert Setup.exe,FixMeit Expert Setup,techinline.net
+FixMe.it,FixMeit Expert Setup.exe,FixMeit Expert Setup,set.me
+FixMe.it,FixMeit Expert Setup.exe,FixMeit Expert Setup,setme.net
+FixMe.it,FixMeit Unattended Access Setup.exe,FixMeit Unattended Access Setup,fixme.it
+FixMe.it,FixMeit Unattended Access Setup.exe,FixMeit Unattended Access Setup,techinline.net
+FixMe.it,FixMeit Unattended Access Setup.exe,FixMeit Unattended Access Setup,set.me
+FixMe.it,FixMeit Unattended Access Setup.exe,FixMeit Unattended Access Setup,setme.net
+FixMe.it,FixMeitClient*.exe,FixMeitClient*,fixme.it
+FixMe.it,FixMeitClient*.exe,FixMeitClient*,techinline.net
+FixMe.it,FixMeitClient*.exe,FixMeitClient*,set.me
+FixMe.it,FixMeitClient*.exe,FixMeitClient*,setme.net
+FixMe.it,fixmeitclient.exe,fixmeitclient,fixme.it
+FixMe.it,fixmeitclient.exe,fixmeitclient,techinline.net
+FixMe.it,fixmeitclient.exe,fixmeitclient,set.me
+FixMe.it,fixmeitclient.exe,fixmeitclient,setme.net
+FixMe.it,TiClientCore.exe,TiClientCore,fixme.it
+FixMe.it,TiClientCore.exe,TiClientCore,techinline.net
+FixMe.it,TiClientCore.exe,TiClientCore,set.me
+FixMe.it,TiClientCore.exe,TiClientCore,setme.net
+FixMe.it,TiClientHelper*.exe,TiClientHelper*,fixme.it
+FixMe.it,TiClientHelper*.exe,TiClientHelper*,techinline.net
+FixMe.it,TiClientHelper*.exe,TiClientHelper*,set.me
+FixMe.it,TiClientHelper*.exe,TiClientHelper*,setme.net
+FixMe.it,TiExpertCore.exe,TiExpertCore,fixme.it
+FixMe.it,TiExpertCore.exe,TiExpertCore,techinline.net
+FixMe.it,TiExpertCore.exe,TiExpertCore,set.me
+FixMe.it,TiExpertCore.exe,TiExpertCore,setme.net
+FixMe.it,TiExpertStandalone.exe,TiExpertStandalone,fixme.it
+FixMe.it,TiExpertStandalone.exe,TiExpertStandalone,techinline.net
+FixMe.it,TiExpertStandalone.exe,TiExpertStandalone,set.me
+FixMe.it,TiExpertStandalone.exe,TiExpertStandalone,setme.net
+FleetDeck,fleetdeck_agent_svc,fleetdeck_agent_svc,fleetdeck.io
+FleetDeck,fleetdeck_agent.exe,fleetdeck_agent,fleetdeck.io
+FleetDeck,fleetdeck_agent_svc.exe,fleetdeck_agent_svc,fleetdeck.io
+FleetDeck,fleetdeck_commander_launcher.exe,fleetdeck_commander_launcher,fleetdeck.io
+FleetDeck,fleetdeck_commander_svc.exe,fleetdeck_commander_svc,fleetdeck.io
+FleetDeck,fleetdeck_installer.exe,fleetdeck_installer,fleetdeck.io
+FleetDeck,fleetdeck-agent.exe,fleetdeck-agent,fleetdeck.io
+Freshservice,Freshservice.DiscoveryProbe.ScanService.exe,Freshservice.DiscoveryProbe.ScanService,NotAvailableDummyValueVlogicK
+Freshservice,Freshservice.DiscoveryProbe.Window.exe,Freshservice.DiscoveryProbe.Window,NotAvailableDummyValueVlogicK
+Freshservice,FSAgentAutoUpdate.exe,FSAgentAutoUpdate,NotAvailableDummyValueVlogicK
+Freshservice,FSAgentService.exe,FSAgentService,NotAvailableDummyValueVlogicK
+Freshservice,FSWmiScanner.exe,FSWmiScanner,NotAvailableDummyValueVlogicK
+GatherPlace-desktop sharing,gp3.exe,gp3,gatherplace.com
+GatherPlace-desktop sharing,gp3.exe,gp3,gatherplace.net
+GatherPlace-desktop sharing,gp4.exe,gp4,gatherplace.com
+GatherPlace-desktop sharing,gp4.exe,gp4,gatherplace.net
+GatherPlace-desktop sharing,gp5.exe,gp5,gatherplace.com
+GatherPlace-desktop sharing,gp5.exe,gp5,gatherplace.net
+GetScreen,getscreen.exe,getscreen,getscreen.me
+GetScreen,getscreen.upd.exe,getscreen.upd,getscreen.me
+GetScreen,getscreen-x86.exe,getscreen-x86,getscreen.me
+GLPI Agent,glpi-agent,glpi-agent,NotAvailableDummyValueVlogicK
+Gorelo RMM,Gorelo.Rmm.Setup.exe,Gorelo.Rmm.Setup,NotAvailableDummyValueVlogicK
+GoToAssist,g2a*.exe,g2a*,getgo.com
+GoToAssist,g2a*.exe,g2a*,fastsupport.com
+GoToAssist,g2a*.exe,g2a*,gotoassist.com
+GoToAssist,g2a*.exe,g2a*,helpme.net
+GoToAssist,g2a*.exe,g2a*,gotoassist.me
+GoToAssist,g2a*.exe,g2a*,gotoassist.at
+GoToAssist,g2a*.exe,g2a*,desktopstreaming.com
+GoToAssist,g2ax_comm_customer.exe,g2ax_comm_customer,getgo.com
+GoToAssist,g2ax_comm_customer.exe,g2ax_comm_customer,fastsupport.com
+GoToAssist,g2ax_comm_customer.exe,g2ax_comm_customer,gotoassist.com
+GoToAssist,g2ax_comm_customer.exe,g2ax_comm_customer,helpme.net
+GoToAssist,g2ax_comm_customer.exe,g2ax_comm_customer,gotoassist.me
+GoToAssist,g2ax_comm_customer.exe,g2ax_comm_customer,gotoassist.at
+GoToAssist,g2ax_comm_customer.exe,g2ax_comm_customer,desktopstreaming.com
+GoToAssist,g2mcomm.exe,g2mcomm,getgo.com
+GoToAssist,g2mcomm.exe,g2mcomm,fastsupport.com
+GoToAssist,g2mcomm.exe,g2mcomm,gotoassist.com
+GoToAssist,g2mcomm.exe,g2mcomm,helpme.net
+GoToAssist,g2mcomm.exe,g2mcomm,gotoassist.me
+GoToAssist,g2mcomm.exe,g2mcomm,gotoassist.at
+GoToAssist,g2mcomm.exe,g2mcomm,desktopstreaming.com
+GoToAssist,GoTo Assist Opener.exe,GoTo Assist Opener,getgo.com
+GoToAssist,GoTo Assist Opener.exe,GoTo Assist Opener,fastsupport.com
+GoToAssist,GoTo Assist Opener.exe,GoTo Assist Opener,gotoassist.com
+GoToAssist,GoTo Assist Opener.exe,GoTo Assist Opener,helpme.net
+GoToAssist,GoTo Assist Opener.exe,GoTo Assist Opener,gotoassist.me
+GoToAssist,GoTo Assist Opener.exe,GoTo Assist Opener,gotoassist.at
+GoToAssist,GoTo Assist Opener.exe,GoTo Assist Opener,desktopstreaming.com
+GoToAssist,goto opener.exe,goto opener,getgo.com
+GoToAssist,goto opener.exe,goto opener,fastsupport.com
+GoToAssist,goto opener.exe,goto opener,gotoassist.com
+GoToAssist,goto opener.exe,goto opener,helpme.net
+GoToAssist,goto opener.exe,goto opener,gotoassist.me
+GoToAssist,goto opener.exe,goto opener,gotoassist.at
+GoToAssist,goto opener.exe,goto opener,desktopstreaming.com
+GoToAssist,gotoassist.exe,gotoassist,getgo.com
+GoToAssist,gotoassist.exe,gotoassist,fastsupport.com
+GoToAssist,gotoassist.exe,gotoassist,gotoassist.com
+GoToAssist,gotoassist.exe,gotoassist,helpme.net
+GoToAssist,gotoassist.exe,gotoassist,gotoassist.me
+GoToAssist,gotoassist.exe,gotoassist,gotoassist.at
+GoToAssist,gotoassist.exe,gotoassist,desktopstreaming.com
+GoToAssist,GoToResolveExternalModuleHandler.exe,GoToResolveExternalModuleHandler,getgo.com
+GoToAssist,GoToResolveExternalModuleHandler.exe,GoToResolveExternalModuleHandler,fastsupport.com
+GoToAssist,GoToResolveExternalModuleHandler.exe,GoToResolveExternalModuleHandler,gotoassist.com
+GoToAssist,GoToResolveExternalModuleHandler.exe,GoToResolveExternalModuleHandler,helpme.net
+GoToAssist,GoToResolveExternalModuleHandler.exe,GoToResolveExternalModuleHandler,gotoassist.me
+GoToAssist,GoToResolveExternalModuleHandler.exe,GoToResolveExternalModuleHandler,gotoassist.at
+GoToAssist,GoToResolveExternalModuleHandler.exe,GoToResolveExternalModuleHandler,desktopstreaming.com
+GoToAssist,GoToResolveFileManager.exe,GoToResolveFileManager,getgo.com
+GoToAssist,GoToResolveFileManager.exe,GoToResolveFileManager,fastsupport.com
+GoToAssist,GoToResolveFileManager.exe,GoToResolveFileManager,gotoassist.com
+GoToAssist,GoToResolveFileManager.exe,GoToResolveFileManager,helpme.net
+GoToAssist,GoToResolveFileManager.exe,GoToResolveFileManager,gotoassist.me
+GoToAssist,GoToResolveFileManager.exe,GoToResolveFileManager,gotoassist.at
+GoToAssist,GoToResolveFileManager.exe,GoToResolveFileManager,desktopstreaming.com
+GoToAssist,GoToResolveLoggerProcess.exe,GoToResolveLoggerProcess,getgo.com
+GoToAssist,GoToResolveLoggerProcess.exe,GoToResolveLoggerProcess,fastsupport.com
+GoToAssist,GoToResolveLoggerProcess.exe,GoToResolveLoggerProcess,gotoassist.com
+GoToAssist,GoToResolveLoggerProcess.exe,GoToResolveLoggerProcess,helpme.net
+GoToAssist,GoToResolveLoggerProcess.exe,GoToResolveLoggerProcess,gotoassist.me
+GoToAssist,GoToResolveLoggerProcess.exe,GoToResolveLoggerProcess,gotoassist.at
+GoToAssist,GoToResolveLoggerProcess.exe,GoToResolveLoggerProcess,desktopstreaming.com
+GoToAssist,GoToResolveNetworkChecker.exe,GoToResolveNetworkChecker,getgo.com
+GoToAssist,GoToResolveNetworkChecker.exe,GoToResolveNetworkChecker,fastsupport.com
+GoToAssist,GoToResolveNetworkChecker.exe,GoToResolveNetworkChecker,gotoassist.com
+GoToAssist,GoToResolveNetworkChecker.exe,GoToResolveNetworkChecker,helpme.net
+GoToAssist,GoToResolveNetworkChecker.exe,GoToResolveNetworkChecker,gotoassist.me
+GoToAssist,GoToResolveNetworkChecker.exe,GoToResolveNetworkChecker,gotoassist.at
+GoToAssist,GoToResolveNetworkChecker.exe,GoToResolveNetworkChecker,desktopstreaming.com
+GoToAssist,GoToResolveProcessChecker.exe,GoToResolveProcessChecker,getgo.com
+GoToAssist,GoToResolveProcessChecker.exe,GoToResolveProcessChecker,fastsupport.com
+GoToAssist,GoToResolveProcessChecker.exe,GoToResolveProcessChecker,gotoassist.com
+GoToAssist,GoToResolveProcessChecker.exe,GoToResolveProcessChecker,helpme.net
+GoToAssist,GoToResolveProcessChecker.exe,GoToResolveProcessChecker,gotoassist.me
+GoToAssist,GoToResolveProcessChecker.exe,GoToResolveProcessChecker,gotoassist.at
+GoToAssist,GoToResolveProcessChecker.exe,GoToResolveProcessChecker,desktopstreaming.com
+GoToAssist,GoToResolveQuickView.exe,GoToResolveQuickView,getgo.com
+GoToAssist,GoToResolveQuickView.exe,GoToResolveQuickView,fastsupport.com
+GoToAssist,GoToResolveQuickView.exe,GoToResolveQuickView,gotoassist.com
+GoToAssist,GoToResolveQuickView.exe,GoToResolveQuickView,helpme.net
+GoToAssist,GoToResolveQuickView.exe,GoToResolveQuickView,gotoassist.me
+GoToAssist,GoToResolveQuickView.exe,GoToResolveQuickView,gotoassist.at
+GoToAssist,GoToResolveQuickView.exe,GoToResolveQuickView,desktopstreaming.com
+GoToAssist,GoToResolveRegistryEditor.exe,GoToResolveRegistryEditor,getgo.com
+GoToAssist,GoToResolveRegistryEditor.exe,GoToResolveRegistryEditor,fastsupport.com
+GoToAssist,GoToResolveRegistryEditor.exe,GoToResolveRegistryEditor,gotoassist.com
+GoToAssist,GoToResolveRegistryEditor.exe,GoToResolveRegistryEditor,helpme.net
+GoToAssist,GoToResolveRegistryEditor.exe,GoToResolveRegistryEditor,gotoassist.me
+GoToAssist,GoToResolveRegistryEditor.exe,GoToResolveRegistryEditor,gotoassist.at
+GoToAssist,GoToResolveRegistryEditor.exe,GoToResolveRegistryEditor,desktopstreaming.com
+GoToAssist,GoToResolveRemoteControl.exe,GoToResolveRemoteControl,getgo.com
+GoToAssist,GoToResolveRemoteControl.exe,GoToResolveRemoteControl,fastsupport.com
+GoToAssist,GoToResolveRemoteControl.exe,GoToResolveRemoteControl,gotoassist.com
+GoToAssist,GoToResolveRemoteControl.exe,GoToResolveRemoteControl,helpme.net
+GoToAssist,GoToResolveRemoteControl.exe,GoToResolveRemoteControl,gotoassist.me
+GoToAssist,GoToResolveRemoteControl.exe,GoToResolveRemoteControl,gotoassist.at
+GoToAssist,GoToResolveRemoteControl.exe,GoToResolveRemoteControl,desktopstreaming.com
+GoToAssist,GoToResolveService.exe,GoToResolveService,getgo.com
+GoToAssist,GoToResolveService.exe,GoToResolveService,fastsupport.com
+GoToAssist,GoToResolveService.exe,GoToResolveService,gotoassist.com
+GoToAssist,GoToResolveService.exe,GoToResolveService,helpme.net
+GoToAssist,GoToResolveService.exe,GoToResolveService,gotoassist.me
+GoToAssist,GoToResolveService.exe,GoToResolveService,gotoassist.at
+GoToAssist,GoToResolveService.exe,GoToResolveService,desktopstreaming.com
+GoToAssist,GoToResolveServiceManager.exe,GoToResolveServiceManager,getgo.com
+GoToAssist,GoToResolveServiceManager.exe,GoToResolveServiceManager,fastsupport.com
+GoToAssist,GoToResolveServiceManager.exe,GoToResolveServiceManager,gotoassist.com
+GoToAssist,GoToResolveServiceManager.exe,GoToResolveServiceManager,helpme.net
+GoToAssist,GoToResolveServiceManager.exe,GoToResolveServiceManager,gotoassist.me
+GoToAssist,GoToResolveServiceManager.exe,GoToResolveServiceManager,gotoassist.at
+GoToAssist,GoToResolveServiceManager.exe,GoToResolveServiceManager,desktopstreaming.com
+GoToAssist,GoToResolveTerminal.exe,GoToResolveTerminal,getgo.com
+GoToAssist,GoToResolveTerminal.exe,GoToResolveTerminal,fastsupport.com
+GoToAssist,GoToResolveTerminal.exe,GoToResolveTerminal,gotoassist.com
+GoToAssist,GoToResolveTerminal.exe,GoToResolveTerminal,helpme.net
+GoToAssist,GoToResolveTerminal.exe,GoToResolveTerminal,gotoassist.me
+GoToAssist,GoToResolveTerminal.exe,GoToResolveTerminal,gotoassist.at
+GoToAssist,GoToResolveTerminal.exe,GoToResolveTerminal,desktopstreaming.com
+GoToAssist,GoToResolveTools32.exe,GoToResolveTools32,getgo.com
+GoToAssist,GoToResolveTools32.exe,GoToResolveTools32,fastsupport.com
+GoToAssist,GoToResolveTools32.exe,GoToResolveTools32,gotoassist.com
+GoToAssist,GoToResolveTools32.exe,GoToResolveTools32,helpme.net
+GoToAssist,GoToResolveTools32.exe,GoToResolveTools32,gotoassist.me
+GoToAssist,GoToResolveTools32.exe,GoToResolveTools32,gotoassist.at
+GoToAssist,GoToResolveTools32.exe,GoToResolveTools32,desktopstreaming.com
+GoToAssist,GoToResolveTools64.exe,GoToResolveTools64,getgo.com
+GoToAssist,GoToResolveTools64.exe,GoToResolveTools64,fastsupport.com
+GoToAssist,GoToResolveTools64.exe,GoToResolveTools64,gotoassist.com
+GoToAssist,GoToResolveTools64.exe,GoToResolveTools64,helpme.net
+GoToAssist,GoToResolveTools64.exe,GoToResolveTools64,gotoassist.me
+GoToAssist,GoToResolveTools64.exe,GoToResolveTools64,gotoassist.at
+GoToAssist,GoToResolveTools64.exe,GoToResolveTools64,desktopstreaming.com
+GoToAssist,GoToResolveUi.exe,GoToResolveUi,getgo.com
+GoToAssist,GoToResolveUi.exe,GoToResolveUi,fastsupport.com
+GoToAssist,GoToResolveUi.exe,GoToResolveUi,gotoassist.com
+GoToAssist,GoToResolveUi.exe,GoToResolveUi,helpme.net
+GoToAssist,GoToResolveUi.exe,GoToResolveUi,gotoassist.me
+GoToAssist,GoToResolveUi.exe,GoToResolveUi,gotoassist.at
+GoToAssist,GoToResolveUi.exe,GoToResolveUi,desktopstreaming.com
+GoToAssist,GoToResolveUnattended.exe,GoToResolveUnattended,getgo.com
+GoToAssist,GoToResolveUnattended.exe,GoToResolveUnattended,fastsupport.com
+GoToAssist,GoToResolveUnattended.exe,GoToResolveUnattended,gotoassist.com
+GoToAssist,GoToResolveUnattended.exe,GoToResolveUnattended,helpme.net
+GoToAssist,GoToResolveUnattended.exe,GoToResolveUnattended,gotoassist.me
+GoToAssist,GoToResolveUnattended.exe,GoToResolveUnattended,gotoassist.at
+GoToAssist,GoToResolveUnattended.exe,GoToResolveUnattended,desktopstreaming.com
+GoToAssist,GoToResolveUnattendedRemover.exe,GoToResolveUnattendedRemover,getgo.com
+GoToAssist,GoToResolveUnattendedRemover.exe,GoToResolveUnattendedRemover,fastsupport.com
+GoToAssist,GoToResolveUnattendedRemover.exe,GoToResolveUnattendedRemover,gotoassist.com
+GoToAssist,GoToResolveUnattendedRemover.exe,GoToResolveUnattendedRemover,helpme.net
+GoToAssist,GoToResolveUnattendedRemover.exe,GoToResolveUnattendedRemover,gotoassist.me
+GoToAssist,GoToResolveUnattendedRemover.exe,GoToResolveUnattendedRemover,gotoassist.at
+GoToAssist,GoToResolveUnattendedRemover.exe,GoToResolveUnattendedRemover,desktopstreaming.com
+GoToAssist,GoToResolveUnattendedUi.exe,GoToResolveUnattendedUi,getgo.com
+GoToAssist,GoToResolveUnattendedUi.exe,GoToResolveUnattendedUi,fastsupport.com
+GoToAssist,GoToResolveUnattendedUi.exe,GoToResolveUnattendedUi,gotoassist.com
+GoToAssist,GoToResolveUnattendedUi.exe,GoToResolveUnattendedUi,helpme.net
+GoToAssist,GoToResolveUnattendedUi.exe,GoToResolveUnattendedUi,gotoassist.me
+GoToAssist,GoToResolveUnattendedUi.exe,GoToResolveUnattendedUi,gotoassist.at
+GoToAssist,GoToResolveUnattendedUi.exe,GoToResolveUnattendedUi,desktopstreaming.com
+GotoHTTP,GotoHTTP*.exe,GotoHTTP*,gotohttp.com
+GotoHTTP,gotohttp.exe,gotohttp,gotohttp.com
+GotoHTTP,GotoHTTP_x64.exe,GotoHTTP_x64,gotohttp.com
+GoToMyPC,g2comm.exe,g2comm,gotomypc.com
+GoToMyPC,g2tray.exe,g2tray,gotomypc.com
+GoToMyPC,AppCore.exe,AppCore,gotomypc.com
+GoToMyPC,G2M.exe,G2M,gotomypc.com
+Goverlan,GovAgentInstallHelper.exe,GovAgentInstallHelper,goverlan.com
+Goverlan,GovAgentx64.exe,GovAgentx64,goverlan.com
+Goverlan,goverrmc.exe,goverrmc,goverlan.com
+Goverlan,GovReachClient.exe,GovReachClient,goverlan.com
+Goverlan,govsrv*.exe,govsrv*,goverlan.com
+Goverlan,govsrv.exe,govsrv,goverlan.com
+Guacamole,guacd.exe,guacd,guacamole.apache.org
+HeartbeatRM,agent-installer-any.exe,agent-installer-any,NotAvailableDummyValueVlogicK
+HeartbeatRM,hbrm-updater-x64.exe,hbrm-updater-x64,NotAvailableDummyValueVlogicK
+HeartbeatRM,hbrm-x64.exe,hbrm-x64,NotAvailableDummyValueVlogicK
+HelpBeam,helpbeam*.exe,helpbeam*,helpbeam.software.informer.com
+HelpU,helpu_install.exe,helpu_install,helpu.co.kr
+HelpU,HelpuManager.exe,HelpuManager,helpu.co.kr
+HelpU,HelpuUpdater.exe,HelpuUpdater,helpu.co.kr
+HelpWire,HelpWire Quick.exe,HelpWire Quick,NotAvailableDummyValueVlogicK
+HelpWire,helpwire.exe,helpwire,NotAvailableDummyValueVlogicK
+HopToDesk,HopToDesk.exe,HopToDesk,NotAvailableDummyValueVlogicK
+HopToDesk,HopToDesk-Standalone.exe,HopToDesk-Standalone,NotAvailableDummyValueVlogicK
+I'm InTouch,iit.exe,iit,01com.com
+I'm InTouch,I'm InTouch Go Installer.exe,I'm InTouch Go Installer,01com.com
+I'm InTouch,intouch.exe,intouch,01com.com
+iDrive,id_tray.exe,id_tray,NotAvailableDummyValueVlogicK
+iDrive,IDriveEClassic.exe,IDriveEClassic,NotAvailableDummyValueVlogicK
+iDrive,IDriveWinSetup.exe,IDriveWinSetup,NotAvailableDummyValueVlogicK
+ILIAS (Learning Management System),ilias.exe,ilias,NotAvailableDummyValueVlogicK
+ImmyBot,ImmyAgent.exe,ImmyAgent,NotAvailableDummyValueVlogicK
+ImmyBot,ImmyBot.Agent.*.exe,ImmyBot.Agent.*,NotAvailableDummyValueVlogicK
+ImmyBot,ImmyUpdater.exe,ImmyUpdater,NotAvailableDummyValueVlogicK
+Instant Housecall,hsloader.exe,hsloader,instanthousecall.com
+Instant Housecall,hsloader.exe,hsloader,secure.instanthousecall.com
+Instant Housecall,hsloader.exe,hsloader,instanthousecall.net
+Instant Housecall,ihcserver.exe,ihcserver,instanthousecall.com
+Instant Housecall,ihcserver.exe,ihcserver,secure.instanthousecall.com
+Instant Housecall,ihcserver.exe,ihcserver,instanthousecall.net
+Instant Housecall,instanthousecall.exe,instanthousecall,instanthousecall.com
+Instant Housecall,instanthousecall.exe,instanthousecall,secure.instanthousecall.com
+Instant Housecall,instanthousecall.exe,instanthousecall,instanthousecall.net
+Insync,Insync.exe,Insync,NotAvailableDummyValueVlogicK
+IntelliAdmin Remote Control,agent_setup_*.exe,agent_setup_*,intelliadmin.com
+IntelliAdmin Remote Control,agent_setup_5.exe,agent_setup_5,intelliadmin.com
+IntelliAdmin Remote Control,iadmin.exe,iadmin,intelliadmin.com
+IntelliAdmin Remote Control,intelliadmin.exe,intelliadmin,intelliadmin.com
+InvGate,DepHlp.exe,DepHlp,NotAvailableDummyValueVlogicK
+InvGate,InvGateAssetsRD.exe,InvGateAssetsRD,NotAvailableDummyValueVlogicK
+InvGate,InvGate-ED.exe,InvGate-ED,NotAvailableDummyValueVlogicK
+InvGate,InvGateRD.exe,InvGateRD,NotAvailableDummyValueVlogicK
+Iperius Remote,IperiusRemote.exe,IperiusRemote,iperiusremote.com
+Iperius Remote,IperiusRemote.exe,IperiusRemote,iperius.com
+Iperius Remote,IperiusRemote.exe,IperiusRemote,iperius-rs.com
+Iperius Remote,iperius.exe,iperius,iperiusremote.com
+Iperius Remote,iperius.exe,iperius,iperius.com
+Iperius Remote,iperius.exe,iperius,iperius-rs.com
+ISL Light,isl_light_client.exe,isl_light_client,islonline.com
+ISL Light,isl_light_client.exe,isl_light_client,islonline.net
+ISL Light,islalwaysonmonitor.exe,islalwaysonmonitor,islonline.com
+ISL Light,islalwaysonmonitor.exe,islalwaysonmonitor,islonline.net
+ISL Light,isllight.exe,isllight,islonline.com
+ISL Light,isllight.exe,isllight,islonline.net
+ISL Light,ISLLightClient.exe,ISLLightClient,islonline.com
+ISL Light,ISLLightClient.exe,ISLLightClient,islonline.net
+ISL Light,isllightservice.exe,isllightservice,islonline.com
+ISL Light,isllightservice.exe,isllightservice,islonline.net
+ITarian (Comodo RMM),ITSMService.exe,ITSMService,itarian.com
+ITarian (Comodo RMM),ITSMService.exe,ITSMService,mdmsupport.comodo.com
+ITarian (Comodo RMM),ITSMService.exe,ITSMService,itsm-us1.comodo.com
+ITarian (Comodo RMM),ITSMService.exe,ITSMService,cmdm.comodo.com
+ITarian (Comodo RMM),ITSMService.exe,ITSMService,remoteaccess.itarian.com
+ITarian (Comodo RMM),ITSMService.exe,ITSMService,servicedesk.itarian.com
+ITarian (Comodo RMM),ITSMService.exe,ITSMService,one.comodo.com
+ITarian (Comodo RMM),rviewer.exe,rviewer,itarian.com
+ITarian (Comodo RMM),rviewer.exe,rviewer,mdmsupport.comodo.com
+ITarian (Comodo RMM),rviewer.exe,rviewer,itsm-us1.comodo.com
+ITarian (Comodo RMM),rviewer.exe,rviewer,cmdm.comodo.com
+ITarian (Comodo RMM),rviewer.exe,rviewer,remoteaccess.itarian.com
+ITarian (Comodo RMM),rviewer.exe,rviewer,servicedesk.itarian.com
+ITarian (Comodo RMM),rviewer.exe,rviewer,one.comodo.com
+ITarian (Comodo RMM),ComodoRemoteControl.exe,ComodoRemoteControl,itarian.com
+ITarian (Comodo RMM),ComodoRemoteControl.exe,ComodoRemoteControl,mdmsupport.comodo.com
+ITarian (Comodo RMM),ComodoRemoteControl.exe,ComodoRemoteControl,itsm-us1.comodo.com
+ITarian (Comodo RMM),ComodoRemoteControl.exe,ComodoRemoteControl,cmdm.comodo.com
+ITarian (Comodo RMM),ComodoRemoteControl.exe,ComodoRemoteControl,remoteaccess.itarian.com
+ITarian (Comodo RMM),ComodoRemoteControl.exe,ComodoRemoteControl,servicedesk.itarian.com
+ITarian (Comodo RMM),ComodoRemoteControl.exe,ComodoRemoteControl,one.comodo.com
+ITarian (Comodo RMM),ITarianRemoteAccessSetup.exe,ITarianRemoteAccessSetup,itarian.com
+ITarian (Comodo RMM),ITarianRemoteAccessSetup.exe,ITarianRemoteAccessSetup,mdmsupport.comodo.com
+ITarian (Comodo RMM),ITarianRemoteAccessSetup.exe,ITarianRemoteAccessSetup,itsm-us1.comodo.com
+ITarian (Comodo RMM),ITarianRemoteAccessSetup.exe,ITarianRemoteAccessSetup,cmdm.comodo.com
+ITarian (Comodo RMM),ITarianRemoteAccessSetup.exe,ITarianRemoteAccessSetup,remoteaccess.itarian.com
+ITarian (Comodo RMM),ITarianRemoteAccessSetup.exe,ITarianRemoteAccessSetup,servicedesk.itarian.com
+ITarian (Comodo RMM),ITarianRemoteAccessSetup.exe,ITarianRemoteAccessSetup,one.comodo.com
+ITarian (Comodo RMM),ITSMAgent.exe,ITSMAgent,itarian.com
+ITarian (Comodo RMM),ITSMAgent.exe,ITSMAgent,mdmsupport.comodo.com
+ITarian (Comodo RMM),ITSMAgent.exe,ITSMAgent,itsm-us1.comodo.com
+ITarian (Comodo RMM),ITSMAgent.exe,ITSMAgent,cmdm.comodo.com
+ITarian (Comodo RMM),ITSMAgent.exe,ITSMAgent,remoteaccess.itarian.com
+ITarian (Comodo RMM),ITSMAgent.exe,ITSMAgent,servicedesk.itarian.com
+ITarian (Comodo RMM),ITSMAgent.exe,ITSMAgent,one.comodo.com
+ITarian (Comodo RMM),ItsmRsp.exe,ItsmRsp,itarian.com
+ITarian (Comodo RMM),ItsmRsp.exe,ItsmRsp,mdmsupport.comodo.com
+ITarian (Comodo RMM),ItsmRsp.exe,ItsmRsp,itsm-us1.comodo.com
+ITarian (Comodo RMM),ItsmRsp.exe,ItsmRsp,cmdm.comodo.com
+ITarian (Comodo RMM),ItsmRsp.exe,ItsmRsp,remoteaccess.itarian.com
+ITarian (Comodo RMM),ItsmRsp.exe,ItsmRsp,servicedesk.itarian.com
+ITarian (Comodo RMM),ItsmRsp.exe,ItsmRsp,one.comodo.com
+ITarian (Comodo RMM),RAccess.exe,RAccess,itarian.com
+ITarian (Comodo RMM),RAccess.exe,RAccess,mdmsupport.comodo.com
+ITarian (Comodo RMM),RAccess.exe,RAccess,itsm-us1.comodo.com
+ITarian (Comodo RMM),RAccess.exe,RAccess,cmdm.comodo.com
+ITarian (Comodo RMM),RAccess.exe,RAccess,remoteaccess.itarian.com
+ITarian (Comodo RMM),RAccess.exe,RAccess,servicedesk.itarian.com
+ITarian (Comodo RMM),RAccess.exe,RAccess,one.comodo.com
+ITarian (Comodo RMM),RDesktop.exe,RDesktop,itarian.com
+ITarian (Comodo RMM),RDesktop.exe,RDesktop,mdmsupport.comodo.com
+ITarian (Comodo RMM),RDesktop.exe,RDesktop,itsm-us1.comodo.com
+ITarian (Comodo RMM),RDesktop.exe,RDesktop,cmdm.comodo.com
+ITarian (Comodo RMM),RDesktop.exe,RDesktop,remoteaccess.itarian.com
+ITarian (Comodo RMM),RDesktop.exe,RDesktop,servicedesk.itarian.com
+ITarian (Comodo RMM),RDesktop.exe,RDesktop,one.comodo.com
+ITarian (Comodo RMM),RHost.exe,RHost,itarian.com
+ITarian (Comodo RMM),RHost.exe,RHost,mdmsupport.comodo.com
+ITarian (Comodo RMM),RHost.exe,RHost,itsm-us1.comodo.com
+ITarian (Comodo RMM),RHost.exe,RHost,cmdm.comodo.com
+ITarian (Comodo RMM),RHost.exe,RHost,remoteaccess.itarian.com
+ITarian (Comodo RMM),RHost.exe,RHost,servicedesk.itarian.com
+ITarian (Comodo RMM),RHost.exe,RHost,one.comodo.com
+ITarian (Comodo RMM),RmmService.exe,RmmService,itarian.com
+ITarian (Comodo RMM),RmmService.exe,RmmService,mdmsupport.comodo.com
+ITarian (Comodo RMM),RmmService.exe,RmmService,itsm-us1.comodo.com
+ITarian (Comodo RMM),RmmService.exe,RmmService,cmdm.comodo.com
+ITarian (Comodo RMM),RmmService.exe,RmmService,remoteaccess.itarian.com
+ITarian (Comodo RMM),RmmService.exe,RmmService,servicedesk.itarian.com
+ITarian (Comodo RMM),RmmService.exe,RmmService,one.comodo.com
+ITSupport247 (ConnectWise),saazapsc.exe,saazapsc,itsupport247.net
+Ivanti Remote Control,AgentlessRC.exe,AgentlessRC,ivanticloud.com
+Ivanti Remote Control,ArcUI.exe,ArcUI,ivanticloud.com
+Ivanti Remote Control,IvantiRemoteControl.exe,IvantiRemoteControl,ivanticloud.com
+Jump Desktop,jumpclient.exe,jumpclient,jumpdesktop.com
+Jump Desktop,jumpclient.exe,jumpclient,jumpto.me
+Jump Desktop,jumpconnect.exe,jumpconnect,jumpdesktop.com
+Jump Desktop,jumpconnect.exe,jumpconnect,jumpto.me
+Jump Desktop,jumpdesktop.exe,jumpdesktop,jumpdesktop.com
+Jump Desktop,jumpdesktop.exe,jumpdesktop,jumpto.me
+Jump Desktop,jumpservice.exe,jumpservice,jumpdesktop.com
+Jump Desktop,jumpservice.exe,jumpservice,jumpto.me
+Jump Desktop,jumpupdater.exe,jumpupdater,jumpdesktop.com
+Jump Desktop,jumpupdater.exe,jumpupdater,jumpto.me
+JumpCloud,JumpCloud.exe,JumpCloud,jumpcloud.com
+JumpCloud,JumpCloud.exe,JumpCloud,api.jumpcloud.com
+JumpCloud,JumpCloud.exe,JumpCloud,assist.jumpcloud.com
+JumpCloud,JumpCloud*.exe,JumpCloud*,jumpcloud.com
+JumpCloud,JumpCloud*.exe,JumpCloud*,api.jumpcloud.com
+JumpCloud,JumpCloud*.exe,JumpCloud*,assist.jumpcloud.com
+Kaseya Agent,KaUsrTsk.exe,KaUsrTsk,kaseya.net
+Kaseya Agent,KaUsrTsk.exe,KaUsrTsk,deploy01.kaseya.com
+Kaseya Agent,KaUsrTsk.exe,KaUsrTsk,managedsupport.kaseya.net
+Kaseya Agent,KaUsrTsk.exe,KaUsrTsk,kaseya.com
+Kaseya Agent,AgentMon.exe,AgentMon,kaseya.net
+Kaseya Agent,AgentMon.exe,AgentMon,deploy01.kaseya.com
+Kaseya Agent,AgentMon.exe,AgentMon,managedsupport.kaseya.net
+Kaseya Agent,AgentMon.exe,AgentMon,kaseya.com
+KHelpDesk,KHelpDesk.exe,KHelpDesk,khelpdesk.com.br
+KickIdler,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,kickidler.com
+KickIdler,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,my.kickidler.com
+KiTTY,kitty.exe,kitty,NotAvailableDummyValueVlogicK
+Komari,komari.exe,komari,NotAvailableDummyValueVlogicK
+LabTech RMM (Now ConnectWise Automate),ltsvc.exe,ltsvc,hostedrmm.com
+LabTech RMM (Now ConnectWise Automate),ltsvcmon.exe,ltsvcmon,hostedrmm.com
+LabTech RMM (Now ConnectWise Automate),lttray.exe,lttray,hostedrmm.com
+LANDesk,issuser.exe,issuser,ivanticloud.com
+LANDesk,landeskagentbootstrap.exe,landeskagentbootstrap,ivanticloud.com
+LANDesk,LANDeskPortalManager.exe,LANDeskPortalManager,ivanticloud.com
+LANDesk,ldin*.exe,ldin*,ivanticloud.com
+LANDesk,ldinv32.exe,ldinv32,ivanticloud.com
+LANDesk,ldsensors.exe,ldsensors,ivanticloud.com
+LANDesk,softmon.exe,softmon,ivanticloud.com
+LANDesk,tmcsvc.exe,tmcsvc,ivanticloud.com
+Laplink Everywhere,laplink.exe,laplink,everywhere.laplink.com
+Laplink Everywhere,laplink.exe,laplink,le.laplink.com
+Laplink Everywhere,laplink.exe,laplink,atled.syspectr.com
+Laplink Everywhere,laplinkeverywhere.exe,laplinkeverywhere,everywhere.laplink.com
+Laplink Everywhere,laplinkeverywhere.exe,laplinkeverywhere,le.laplink.com
+Laplink Everywhere,laplinkeverywhere.exe,laplinkeverywhere,atled.syspectr.com
+Laplink Everywhere,laplink-everywhere-setup*.exe,laplink-everywhere-setup*,everywhere.laplink.com
+Laplink Everywhere,laplink-everywhere-setup*.exe,laplink-everywhere-setup*,le.laplink.com
+Laplink Everywhere,laplink-everywhere-setup*.exe,laplink-everywhere-setup*,atled.syspectr.com
+Laplink Everywhere,llrcservice.exe,llrcservice,everywhere.laplink.com
+Laplink Everywhere,llrcservice.exe,llrcservice,le.laplink.com
+Laplink Everywhere,llrcservice.exe,llrcservice,atled.syspectr.com
+Laplink Everywhere,serverproxyservice.exe,serverproxyservice,everywhere.laplink.com
+Laplink Everywhere,serverproxyservice.exe,serverproxyservice,le.laplink.com
+Laplink Everywhere,serverproxyservice.exe,serverproxyservice,atled.syspectr.com
+Laplink Everywhere,OOSysAgent.exe,OOSysAgent,everywhere.laplink.com
+Laplink Everywhere,OOSysAgent.exe,OOSysAgent,le.laplink.com
+Laplink Everywhere,OOSysAgent.exe,OOSysAgent,atled.syspectr.com
+Laplink Gold,tsircusr.exe,tsircusr,wen.laplink.com
+Level.io,level.exe,level,level.io
+Level.io,level.exe,level,builds.level.io
+Level.io,level.exe,level,agents.level.io
+Level.io,level.exe,level,online.level.io
+Level.io,level-remote-control-ffmpeg.exe,level-remote-control-ffmpeg,level.io
+Level.io,level-remote-control-ffmpeg.exe,level-remote-control-ffmpeg,builds.level.io
+Level.io,level-remote-control-ffmpeg.exe,level-remote-control-ffmpeg,agents.level.io
+Level.io,level-remote-control-ffmpeg.exe,level-remote-control-ffmpeg,online.level.io
+Level.io,level-windows-amd64.exe,level-windows-amd64,level.io
+Level.io,level-windows-amd64.exe,level-windows-amd64,builds.level.io
+Level.io,level-windows-amd64.exe,level-windows-amd64,agents.level.io
+Level.io,level-windows-amd64.exe,level-windows-amd64,online.level.io
+LiteManager,lmnoipserver.exe,lmnoipserver,litemanager.com
+LiteManager,lmnoipserver.exe,lmnoipserver,litemanager.ru
+LiteManager,romfusclient.exe,romfusclient,litemanager.com
+LiteManager,romfusclient.exe,romfusclient,litemanager.ru
+LiteManager,romserver.exe,romserver,litemanager.com
+LiteManager,romserver.exe,romserver,litemanager.ru
+LiteManager,romviewer.exe,romviewer,litemanager.com
+LiteManager,romviewer.exe,romviewer,litemanager.ru
+LocalXpose,loclx.exe,loclx,NotAvailableDummyValueVlogicK
+LogMeIn,LogMeIn.exe,LogMeIn,logmein.com
+LogMeIn,LogMeIn.exe,LogMeIn,logmein-gateway.com
+LogMeIn,LogMeIn.exe,LogMeIn,logmein.eu
+LogMeIn,LogMeIn.exe,LogMeIn,logmeinrescue.com
+LogMeIn,LogMeIn.exe,LogMeIn,logmeininc.com
+LogMeIn,lmiguardiansvc.exe,lmiguardiansvc,logmein.com
+LogMeIn,lmiguardiansvc.exe,lmiguardiansvc,logmein-gateway.com
+LogMeIn,lmiguardiansvc.exe,lmiguardiansvc,logmein.eu
+LogMeIn,lmiguardiansvc.exe,lmiguardiansvc,logmeinrescue.com
+LogMeIn,lmiguardiansvc.exe,lmiguardiansvc,logmeininc.com
+LogMeIn rescue,lmi_rescue.exe,lmi_rescue,logmeinrescue.com
+LogMeIn rescue,lmi_rescue.exe,lmi_rescue,logmeinrescue.eu
+LogMeIn rescue,lmi_rescue_srv.exe,lmi_rescue_srv,logmeinrescue.com
+LogMeIn rescue,lmi_rescue_srv.exe,lmi_rescue_srv,logmeinrescue.eu
+LogMeIn rescue,support-logmeinrescue*.exe,support-logmeinrescue*,logmeinrescue.com
+LogMeIn rescue,support-logmeinrescue*.exe,support-logmeinrescue*,logmeinrescue.eu
+LogMeIn rescue,support-logmeinrescue.exe,support-logmeinrescue,logmeinrescue.com
+LogMeIn rescue,support-logmeinrescue.exe,support-logmeinrescue,logmeinrescue.eu
+Lunixar,Lunixar.exe,Lunixar,NotAvailableDummyValueVlogicK
+Lunixar,LunixarRemote.exe,LunixarRemote,NotAvailableDummyValueVlogicK
+Lunixar,LunixarUpdater.exe,LunixarUpdater,NotAvailableDummyValueVlogicK
+Manage Engine (Desktop Central),dcagentregister.exe,dcagentregister,desktopcentral.manageengine.com
+Manage Engine (Desktop Central),dcagentregister.exe,dcagentregister,desktopcentral.manageengine.com.eu
+Manage Engine (Desktop Central),dcagentregister.exe,dcagentregister,desktopcentral.manageengine.cn
+Manage Engine (Desktop Central),dcagentregister.exe,dcagentregister,dms.zoho.com
+Manage Engine (Desktop Central),dcagentregister.exe,dcagentregister,dms.zoho.com.eu
+Manage Engine (Desktop Central),dcagentregister.exe,dcagentregister,dms.zoho.com.cn
+Manage Engine (Desktop Central),dcagentservice.exe,dcagentservice,desktopcentral.manageengine.com
+Manage Engine (Desktop Central),dcagentservice.exe,dcagentservice,desktopcentral.manageengine.com.eu
+Manage Engine (Desktop Central),dcagentservice.exe,dcagentservice,desktopcentral.manageengine.cn
+Manage Engine (Desktop Central),dcagentservice.exe,dcagentservice,dms.zoho.com
+Manage Engine (Desktop Central),dcagentservice.exe,dcagentservice,dms.zoho.com.eu
+Manage Engine (Desktop Central),dcagentservice.exe,dcagentservice,dms.zoho.com.cn
+ManageEngine,ManageEngine_Remote_Access_Plus.exe,ManageEngine_Remote_Access_Plus,NotAvailableDummyValueVlogicK
+ManageEngine ServiceDesk Plus,ManageEngine_ServiceDesk_Plus.exe,ManageEngine_ServiceDesk_Plus,NotAvailableDummyValueVlogicK
+MEGA Sync,megasyncsetup64.exe,megasyncsetup64,NotAvailableDummyValueVlogicK
+MEGA Sync,megaupdater.exe,megaupdater,NotAvailableDummyValueVlogicK
+MeshCentral,MeshAgent.exe,MeshAgent,meshcentral.com
+MeshCentral,meshagent*.exe,meshagent*,meshcentral.com
+MeshCentral,meshcentral*.exe,meshcentral*,meshcentral.com
+Microsoft Quick Assist,quickassist.exe,quickassist,support.services.microsoft.com
+Mikogo,mikogo.exe,mikogo,real-time-collaboration.com
+Mikogo,mikogo.exe,mikogo,mikogo4.com
+Mikogo,mikogo.exe,mikogo,mikogo.com
+Mikogo,mikogolauncher.exe,mikogolauncher,real-time-collaboration.com
+Mikogo,mikogolauncher.exe,mikogolauncher,mikogo4.com
+Mikogo,mikogolauncher.exe,mikogolauncher,mikogo.com
+Mikogo,mikogo-service.exe,mikogo-service,real-time-collaboration.com
+Mikogo,mikogo-service.exe,mikogo-service,mikogo4.com
+Mikogo,mikogo-service.exe,mikogo-service,mikogo.com
+Mikogo,mikogo-starter.exe,mikogo-starter,real-time-collaboration.com
+Mikogo,mikogo-starter.exe,mikogo-starter,mikogo4.com
+Mikogo,mikogo-starter.exe,mikogo-starter,mikogo.com
+Mikogo,mikogo-screen-service.exe,mikogo-screen-service,real-time-collaboration.com
+Mikogo,mikogo-screen-service.exe,mikogo-screen-service,mikogo4.com
+Mikogo,mikogo-screen-service.exe,mikogo-screen-service,mikogo.com
+MioNet (WD Anywhere Access),mionet.exe,mionet,NotAvailableDummyValueVlogicK
+MioNet (WD Anywhere Access),mionetmanager.exe,mionetmanager,NotAvailableDummyValueVlogicK
+Miradore,StatementView.msi,StatementView.msi,NotAvailableDummyValueVlogicK
+MobaXterm,MobaXterm.exe,MobaXterm,NotAvailableDummyValueVlogicK
+MobaXterm,MobaXterm_Personal*.exe,MobaXterm_Personal*,NotAvailableDummyValueVlogicK
+MobaXterm,MoTTY.exe,MoTTY,NotAvailableDummyValueVlogicK
+Monitic,amon.exe,amon,NotAvailableDummyValueVlogicK
+Monitic,MoniticInstaller.exe,MoniticInstaller,NotAvailableDummyValueVlogicK
+Mouse Without Borders,MouseWithoutBorders.exe,MouseWithoutBorders,NotAvailableDummyValueVlogicK
+mRemoteNG,mRemoteNG.exe,mRemoteNG,mremoteng.org
+MSP360,CloudBerryRemoteAssistant.exe,CloudBerryRemoteAssistant,msp360.com
+MSP360,CloudBerryRemoteAssistant.exe,CloudBerryRemoteAssistant,cloudberrylab.com
+MSP360,CloudBerryRemoteAssistant.exe,CloudBerryRemoteAssistant,mspbackups.com
+MSP360,cbb.exe,cbb,msp360.com
+MSP360,cbb.exe,cbb,cloudberrylab.com
+MSP360,cbb.exe,cbb,mspbackups.com
+MSP360,CBBackupPlan.exe,CBBackupPlan,msp360.com
+MSP360,CBBackupPlan.exe,CBBackupPlan,cloudberrylab.com
+MSP360,CBBackupPlan.exe,CBBackupPlan,mspbackups.com
+MSP360,Cloud.Backup.RM.Service.exe,Cloud.Backup.RM.Service,msp360.com
+MSP360,Cloud.Backup.RM.Service.exe,Cloud.Backup.RM.Service,cloudberrylab.com
+MSP360,Cloud.Backup.RM.Service.exe,Cloud.Backup.RM.Service,mspbackups.com
+MSP360,Cloud.Backup.Scheduler.exe,Cloud.Backup.Scheduler,msp360.com
+MSP360,Cloud.Backup.Scheduler.exe,Cloud.Backup.Scheduler,cloudberrylab.com
+MSP360,Cloud.Backup.Scheduler.exe,Cloud.Backup.Scheduler,mspbackups.com
+MSP360,CloudRaCmd.exe,CloudRaCmd,msp360.com
+MSP360,CloudRaCmd.exe,CloudRaCmd,cloudberrylab.com
+MSP360,CloudRaCmd.exe,CloudRaCmd,mspbackups.com
+MSP360,CloudRaSd.exe,CloudRaSd,msp360.com
+MSP360,CloudRaSd.exe,CloudRaSd,cloudberrylab.com
+MSP360,CloudRaSd.exe,CloudRaSd,mspbackups.com
+MSP360,CloudRaService.exe,CloudRaService,msp360.com
+MSP360,CloudRaService.exe,CloudRaService,cloudberrylab.com
+MSP360,CloudRaService.exe,CloudRaService,mspbackups.com
+MSP360,CloudRaUtilities.exe,CloudRaUtilities,msp360.com
+MSP360,CloudRaUtilities.exe,CloudRaUtilities,cloudberrylab.com
+MSP360,CloudRaUtilities.exe,CloudRaUtilities,mspbackups.com
+MSP360,RMM.Agent.exe,RMM.Agent,msp360.com
+MSP360,RMM.Agent.exe,RMM.Agent,cloudberrylab.com
+MSP360,RMM.Agent.exe,RMM.Agent,mspbackups.com
+MyGreenPC,mygreenpc.exe,mygreenpc,mygreenpc.com
+MyIVO,myivomanager.exe,myivomanager,myivo-server.software.informer.com
+MyIVO,myivomgr.exe,myivomgr,myivo-server.software.informer.com
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,remote.management
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,logicnow.com
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,systemmonitor.us
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,systemmonitor.eu.com
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,system-monitor.com
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,systemmonitor.us.cdn.cloudflare.net
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,cloudbackup.management
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,systemmonitor.co.uk
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,n-able.com
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,beanywhere.com
+N-Able Advanced Monitoring Agent,Agent_*_RW.exe,Agent_*_RW,swi-tc.com
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,remote.management
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,logicnow.com
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,systemmonitor.us
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,systemmonitor.eu.com
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,system-monitor.com
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,systemmonitor.us.cdn.cloudflare.net
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,cloudbackup.management
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,systemmonitor.co.uk
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,n-able.com
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,beanywhere.com
+N-Able Advanced Monitoring Agent,BASEClient.exe,BASEClient,swi-tc.com
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,remote.management
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,logicnow.com
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,systemmonitor.us
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,systemmonitor.eu.com
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,system-monitor.com
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,systemmonitor.us.cdn.cloudflare.net
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,cloudbackup.management
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,systemmonitor.co.uk
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,n-able.com
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,beanywhere.com
+N-Able Advanced Monitoring Agent,BASupSrvcCnfg.exe,BASupSrvcCnfg,swi-tc.com
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,remote.management
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,logicnow.com
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,systemmonitor.us
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,systemmonitor.eu.com
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,system-monitor.com
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,systemmonitor.us.cdn.cloudflare.net
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,cloudbackup.management
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,systemmonitor.co.uk
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,n-able.com
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,beanywhere.com
+N-Able Advanced Monitoring Agent,winagent.exe,winagent,swi-tc.com
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,remote.management
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,logicnow.com
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,systemmonitor.us
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,systemmonitor.eu.com
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,system-monitor.com
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,systemmonitor.us.cdn.cloudflare.net
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,cloudbackup.management
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,systemmonitor.co.uk
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,n-able.com
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,beanywhere.com
+N-Able Advanced Monitoring Agent,BASupApp.exe,BASupApp,swi-tc.com
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,remote.management
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,logicnow.com
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,systemmonitor.us
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,systemmonitor.eu.com
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,system-monitor.com
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,systemmonitor.us.cdn.cloudflare.net
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,cloudbackup.management
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,systemmonitor.co.uk
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,n-able.com
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,beanywhere.com
+N-Able Advanced Monitoring Agent,BASupSrvc.exe,BASupSrvc,swi-tc.com
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,remote.management
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,logicnow.com
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,systemmonitor.us
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,systemmonitor.eu.com
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,system-monitor.com
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,systemmonitor.us.cdn.cloudflare.net
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,cloudbackup.management
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,systemmonitor.co.uk
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,n-able.com
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,beanywhere.com
+N-Able Advanced Monitoring Agent,BASupTSHelper.exe,BASupTSHelper,swi-tc.com
+N-ABLE Remote Access Software,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,n-able.com
+NateOn-desktop sharing,nateon*.exe,nateon*,nate.com
+NateOn-desktop sharing,nateon.exe,nateon,nate.com
+NateOn-desktop sharing,nateonmain.exe,nateonmain,nate.com
+Naverisk,naveriskagent.exe,naveriskagent,naverisk.com
+Naverisk,AgentSetup-*.exe,AgentSetup-*,naverisk.com
+Net Monitor for Employees,nmep_agtconfig.exe,nmep_agtconfig,NotAvailableDummyValueVlogicK
+Net Monitor for Employees,nmep_ctrlagent.exe,nmep_ctrlagent,NotAvailableDummyValueVlogicK
+Net Monitor for Employees,nmep_ctrlagentsvc.exe,nmep_ctrlagentsvc,NotAvailableDummyValueVlogicK
+Net Monitor for Employees,winpty-agent.exe,winpty-agent,NotAvailableDummyValueVlogicK
+Net Monitor for Employees,winpty-agent64.exe,winpty-agent64,NotAvailableDummyValueVlogicK
+NetBird,netbird.exe,netbird,NotAvailableDummyValueVlogicK
+NetBird,netbird-ui.exe,netbird-ui,NotAvailableDummyValueVlogicK
+NetLock RMM,NetLock_RMM_Agent_Installer.exe,NetLock_RMM_Agent_Installer,NotAvailableDummyValueVlogicK
+NetLock RMM,NetLock_RMM_User_Process.exe,NetLock_RMM_User_Process,NotAvailableDummyValueVlogicK
+NetLock RMM,NetLock_RMM_User_UAC.exe,NetLock_RMM_User_UAC,NotAvailableDummyValueVlogicK
+Netop Remote Control (Impero Connect),nldrw32.exe,nldrw32,imperosoftware.com
+Netop Remote Control (Impero Connect),nldrw32.exe,nldrw32,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),nldrw32.exe,nldrw32,netop.com
+Netop Remote Control (Impero Connect),Connect.Backdrop.cloud*.exe,Connect.Backdrop.cloud*,imperosoftware.com
+Netop Remote Control (Impero Connect),Connect.Backdrop.cloud*.exe,Connect.Backdrop.cloud*,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),Connect.Backdrop.cloud*.exe,Connect.Backdrop.cloud*,netop.com
+Netop Remote Control (Impero Connect),ImperoClientSVC.exe,ImperoClientSVC,imperosoftware.com
+Netop Remote Control (Impero Connect),ImperoClientSVC.exe,ImperoClientSVC,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),ImperoClientSVC.exe,ImperoClientSVC,netop.com
+Netop Remote Control (Impero Connect),ImperoInit.exe,ImperoInit,imperosoftware.com
+Netop Remote Control (Impero Connect),ImperoInit.exe,ImperoInit,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),ImperoInit.exe,ImperoInit,netop.com
+Netop Remote Control (Impero Connect),Netop Ondemand.exe,Netop Ondemand,imperosoftware.com
+Netop Remote Control (Impero Connect),Netop Ondemand.exe,Netop Ondemand,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),Netop Ondemand.exe,Netop Ondemand,netop.com
+Netop Remote Control (Impero Connect),ngstw32.exe,ngstw32,imperosoftware.com
+Netop Remote Control (Impero Connect),ngstw32.exe,ngstw32,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),ngstw32.exe,ngstw32,netop.com
+Netop Remote Control (Impero Connect),nhostsvc.exe,nhostsvc,imperosoftware.com
+Netop Remote Control (Impero Connect),nhostsvc.exe,nhostsvc,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),nhostsvc.exe,nhostsvc,netop.com
+Netop Remote Control (Impero Connect),nhstw32.exe,nhstw32,imperosoftware.com
+Netop Remote Control (Impero Connect),nhstw32.exe,nhstw32,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),nhstw32.exe,nhstw32,netop.com
+Netop Remote Control (Impero Connect),rmserverconsolemediator.exe,rmserverconsolemediator,imperosoftware.com
+Netop Remote Control (Impero Connect),rmserverconsolemediator.exe,rmserverconsolemediator,connect.backdrop.cloud
+Netop Remote Control (Impero Connect),rmserverconsolemediator.exe,rmserverconsolemediator,netop.com
+Netreo,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,charon.netreo.net
+Netreo,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,activation.netreo.net
+Netreo,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,api.netreo.com
+Netreo,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,netreo.com
+NetSupport Manager,client32.exe,client32,netsupportsoftware.com
+NetSupport Manager,client32.exe,client32,netsupportmanager.com
+NetSupport Manager,client32.exe,client32,geo.netsupportsoftware.com
+NetSupport Manager,pciclient.exe,pciclient,netsupportsoftware.com
+NetSupport Manager,pciclient.exe,pciclient,netsupportmanager.com
+NetSupport Manager,pciclient.exe,pciclient,geo.netsupportsoftware.com
+NetSupport Manager,pcicfgui.exe,pcicfgui,netsupportsoftware.com
+NetSupport Manager,pcicfgui.exe,pcicfgui,netsupportmanager.com
+NetSupport Manager,pcicfgui.exe,pcicfgui,geo.netsupportsoftware.com
+NetSupport Manager,pcictlui.exe,pcictlui,netsupportsoftware.com
+NetSupport Manager,pcictlui.exe,pcictlui,netsupportmanager.com
+NetSupport Manager,pcictlui.exe,pcictlui,geo.netsupportsoftware.com
+NetSupport Manager,remcmdstub.exe,remcmdstub,netsupportsoftware.com
+NetSupport Manager,remcmdstub.exe,remcmdstub,netsupportmanager.com
+NetSupport Manager,remcmdstub.exe,remcmdstub,geo.netsupportsoftware.com
+Neturo,neturo*.exe,neturo*,neturo.uplus.co.kr
+Neturo,neturo.exe,neturo,neturo.uplus.co.kr
+Neturo,ntrntservice.exe,ntrntservice,neturo.uplus.co.kr
+Netviewer,netviewer*.exe,netviewer*,NotAvailableDummyValueVlogicK
+Netviewer,netviewer.exe,netviewer,NotAvailableDummyValueVlogicK
+Netviewer,nvClient.exe,nvClient,NotAvailableDummyValueVlogicK
+Netviewer,nvConsole.exe,nvConsole,NotAvailableDummyValueVlogicK
+Nezha,dashboard-windows-amd64.exe,dashboard-windows-amd64,NotAvailableDummyValueVlogicK
+Nezha,nezha-agent.exe,nezha-agent,NotAvailableDummyValueVlogicK
+ngrok,ngrok.exe,ngrok,ngrok.com
+Ninite Pro (Ninite Agent),Ninite.exe,Ninite,NotAvailableDummyValueVlogicK
+Ninite Pro (Ninite Agent),NiniteAgent.exe,NiniteAgent,NotAvailableDummyValueVlogicK
+Ninite Pro (Ninite Agent),NiniteOne.exe,NiniteOne,NotAvailableDummyValueVlogicK
+Ninite Pro (Ninite Agent),NinitePro.exe,NinitePro,NotAvailableDummyValueVlogicK
+NinjaOne (NinjaRMM),NinjaRMMAgent.exe,NinjaRMMAgent,ninjarmm.com
+NinjaOne (NinjaRMM),NinjaRMMAgent.exe,NinjaRMMAgent,ninjaone.com
+NinjaOne (NinjaRMM),NinjaRMMAgent.exe,NinjaRMMAgent,resources.ninjarmm.com
+NinjaOne (NinjaRMM),NinjaRMMAgenPatcher.exe,NinjaRMMAgenPatcher,ninjarmm.com
+NinjaOne (NinjaRMM),NinjaRMMAgenPatcher.exe,NinjaRMMAgenPatcher,ninjaone.com
+NinjaOne (NinjaRMM),NinjaRMMAgenPatcher.exe,NinjaRMMAgenPatcher,resources.ninjarmm.com
+NinjaOne (NinjaRMM),NinjaRMMAgentPatcher.exe,NinjaRMMAgentPatcher,ninjarmm.com
+NinjaOne (NinjaRMM),NinjaRMMAgentPatcher.exe,NinjaRMMAgentPatcher,ninjaone.com
+NinjaOne (NinjaRMM),NinjaRMMAgentPatcher.exe,NinjaRMMAgentPatcher,resources.ninjarmm.com
+NinjaOne (NinjaRMM),ninjarmm-cli.exe,ninjarmm-cli,ninjarmm.com
+NinjaOne (NinjaRMM),ninjarmm-cli.exe,ninjarmm-cli,ninjaone.com
+NinjaOne (NinjaRMM),ninjarmm-cli.exe,ninjarmm-cli,resources.ninjarmm.com
+NoMachine,nomachine*.exe,nomachine*,nomachine.com
+NoMachine,nxd.exe,nxd,nomachine.com
+NoMachine,nxplayer.exe,nxplayer,nomachine.com
+NTR Remote,NTRsupportPro_EN.exe,NTRsupportPro_EN,ntrsupport.com
+NVDA (Non-Visual Desktop Access),nvda.exe,nvda,NotAvailableDummyValueVlogicK
+NVDA (Non-Visual Desktop Access),nvda_*.exe,nvda_*,NotAvailableDummyValueVlogicK
+NVDA (Non-Visual Desktop Access),nvda_service.exe,nvda_service,NotAvailableDummyValueVlogicK
+OCS inventory,ocsinventory.exe,ocsinventory,ocsinventory-ng.org
+OCS inventory,ocsservice.exe,ocsservice,ocsinventory-ng.org
+Onionshare,onionshare*.exe,onionshare*,NotAvailableDummyValueVlogicK
+OptiTune,OptiTuneAgent.exe,OptiTuneAgent,optitune.com
+OptiTune,OptiTuneAgent.exe,OptiTuneAgent,optitune.us
+OptiTune,OptiTuneAgent.exe,OptiTuneAgent,opti-tune.com
+OptiTune,OTPowerShell.exe,OTPowerShell,optitune.com
+OptiTune,OTPowerShell.exe,OTPowerShell,optitune.us
+OptiTune,OTPowerShell.exe,OTPowerShell,opti-tune.com
+OptiTune,OTService.exe,OTService,optitune.com
+OptiTune,OTService.exe,OTService,optitune.us
+OptiTune,OTService.exe,OTService,opti-tune.com
+Panorama9,Panorama9.exe,Panorama9,panorama9.com
+Panorama9,Panorama9.exe,Panorama9,trusted.panorama9.com
+Panorama9,Panorama9.exe,Panorama9,changes.panorama9.com
+Panorama9,p9agent*.exe,p9agent*,panorama9.com
+Panorama9,p9agent*.exe,p9agent*,trusted.panorama9.com
+Panorama9,p9agent*.exe,p9agent*,changes.panorama9.com
+Parallels Access,parallelsaccess-*.exe,parallelsaccess-*,access.parallels.com
+Parallels Access,prl_deskctl_agent.exe,prl_deskctl_agent,access.parallels.com
+Parallels Access,prl_deskctl_wizard.exe,prl_deskctl_wizard,access.parallels.com
+Parallels Access,prl_pm_service.exe,prl_pm_service,access.parallels.com
+Parallels Access,TSClient.exe,TSClient,access.parallels.com
+Parallels RAS,rasagent.exe,rasagent,NotAvailableDummyValueVlogicK
+Parsec,parsecd.exe,parsecd,parsec.app
+Parsec,pservice.exe,pservice,parsec.app
+pcAnywhere,awhost32.exe,awhost32,NotAvailableDummyValueVlogicK
+pcAnywhere,awrem32.exe,awrem32,NotAvailableDummyValueVlogicK
+pcAnywhere,pcaquickconnect.exe,pcaquickconnect,NotAvailableDummyValueVlogicK
+pcAnywhere,winaw32.exe,winaw32,NotAvailableDummyValueVlogicK
+PChelpware,PcHelpWare_viewer.exe,PcHelpWare_viewer,NotAvailableDummyValueVlogicK
+Pcnow,mwcliun.exe,mwcliun,NotAvailableDummyValueVlogicK
+Pcnow,pcnmgr.exe,pcnmgr,NotAvailableDummyValueVlogicK
+Pcnow,webexpcnow.exe,webexpcnow,NotAvailableDummyValueVlogicK
+PCVisit,pcvisit_*.exe,pcvisit_*,pcvisit.com
+PCVisit,pcvisit_*.exe,pcvisit_*,pcvisit.de
+PCVisit,pcvisit.exe,pcvisit,pcvisit.com
+PCVisit,pcvisit.exe,pcvisit,pcvisit.de
+PCVisit,pcvisit_client.exe,pcvisit_client,pcvisit.com
+PCVisit,pcvisit_client.exe,pcvisit_client,pcvisit.de
+PCVisit,pcvisit_service_client.exe,pcvisit_service_client,pcvisit.com
+PCVisit,pcvisit_service_client.exe,pcvisit_service_client,pcvisit.de
+PCVisit,pcvisit-easysupport.exe,pcvisit-easysupport,pcvisit.com
+PCVisit,pcvisit-easysupport.exe,pcvisit-easysupport,pcvisit.de
+PDQ Connect,pdq-connect*.exe,pdq-connect*,app.pdq.com
+PDQ Connect,pdq-connect*.exe,pdq-connect*,cfcdn.pdq.com
+PDQ Inventory,PDQInventory.exe,PDQInventory,pdq.com
+Pilixo,Pilixo_Installer*.exe,Pilixo_Installer*,pilixo.com
+Pilixo,Pilixo_Installer*.exe,Pilixo_Installer*,download.pilixo.com
+PiTunnel,pitunnel,pitunnel,NotAvailableDummyValueVlogicK
+Pocket Cloud (Wyse),pocketcloud*.exe,pocketcloud*,NotAvailableDummyValueVlogicK
+Pocket Controller,pocketcloudservice.exe,pocketcloudservice,soti.net
+Pocket Controller,pocketcontroller.exe,pocketcontroller,soti.net
+Pocket Controller,wysebrowser.exe,wysebrowser,soti.net
+Pocket Controller,XSightService.exe,XSightService,soti.net
+PSEXEC,psexec.exe,psexec,NotAvailableDummyValueVlogicK
+PSEXEC,psexec64.exe,psexec64,NotAvailableDummyValueVlogicK
+PSEXEC,psexecsvc.exe,psexecsvc,NotAvailableDummyValueVlogicK
+PSEXEC (Clone),csexec.exe,csexec,NotAvailableDummyValueVlogicK
+PSEXEC (Clone),PAExec-*.exe,PAExec-*,NotAvailableDummyValueVlogicK
+PSEXEC (Clone),paexec.exe,paexec,NotAvailableDummyValueVlogicK
+PSEXEC (Clone),remcom.exe,remcom,NotAvailableDummyValueVlogicK
+PSEXEC (Clone),remcomsvc.exe,remcomsvc,NotAvailableDummyValueVlogicK
+PSEXEC (Clone),xcmd.exe,xcmd,NotAvailableDummyValueVlogicK
+PSEXEC (Clone),xcmdsvc.exe,xcmdsvc,NotAvailableDummyValueVlogicK
+Pulseway,pulsewayagent.exe,pulsewayagent,pulseway.com
+Pulseway,PCMonitorManager.exe,PCMonitorManager,pulseway.com
+Pulseway,pcmonitorsrv.exe,pcmonitorsrv,pulseway.com
+PuTTY,putty.exe,putty,NotAvailableDummyValueVlogicK
+PuTTY,puttytray.exe,puttytray,NotAvailableDummyValueVlogicK
+QQ IM-remote assistance,qq.exe,qq,mdt.qq.com
+QQ IM-remote assistance,qq.exe,qq,desktop.qq.com
+QQ IM-remote assistance,qq.exe,qq,upload_data.qq.com
+QQ IM-remote assistance,qq.exe,qq,qq-messenger.en.softonic.com
+QQ IM-remote assistance,qqpcmgr.exe,qqpcmgr,mdt.qq.com
+QQ IM-remote assistance,qqpcmgr.exe,qqpcmgr,desktop.qq.com
+QQ IM-remote assistance,qqpcmgr.exe,qqpcmgr,upload_data.qq.com
+QQ IM-remote assistance,qqpcmgr.exe,qqpcmgr,qq-messenger.en.softonic.com
+QQ IM-remote assistance,QQProtect.exe,QQProtect,mdt.qq.com
+QQ IM-remote assistance,QQProtect.exe,QQProtect,desktop.qq.com
+QQ IM-remote assistance,QQProtect.exe,QQProtect,upload_data.qq.com
+QQ IM-remote assistance,QQProtect.exe,QQProtect,qq-messenger.en.softonic.com
+Quest KACE Agent (formerly Dell KACE),konea.exe,konea,kace.com
+Radmin,rserver3.exe,rserver3,radmin.com
+Radmin,Radmin.exe,Radmin,radmin.com
+Rapid7,ir_agent.exe,ir_agent,analytics.insight.rapid7.com
+Rapid7,ir_agent.exe,ir_agent,endpoint.ingress.rapid7.com
+Rapid7,rapid7_agent_core.exe,rapid7_agent_core,analytics.insight.rapid7.com
+Rapid7,rapid7_agent_core.exe,rapid7_agent_core,endpoint.ingress.rapid7.com
+Rapid7,rapid7_endpoint_broker.exe,rapid7_endpoint_broker,analytics.insight.rapid7.com
+Rapid7,rapid7_endpoint_broker.exe,rapid7_endpoint_broker,endpoint.ingress.rapid7.com
+RdClient,rdclient.exe,rdclient,NotAvailableDummyValueVlogicK
+RdClient,RdClientInstaller.exe,RdClientInstaller,NotAvailableDummyValueVlogicK
+RDCMan,RDCMan.exe,RDCMan,NotAvailableDummyValueVlogicK
+RDCMan,RDCMan-x86.exe,RDCMan-x86,NotAvailableDummyValueVlogicK
+rdp2tcp,tdp2tcp.exe,tdp2tcp,NotAvailableDummyValueVlogicK
+RDPView,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,systemmanager.ru
+rdpwrap,RDPCheck.exe,RDPCheck,NotAvailableDummyValueVlogicK
+rdpwrap,RDPConf.exe,RDPConf,NotAvailableDummyValueVlogicK
+rdpwrap,RDPWInst.exe,RDPWInst,NotAvailableDummyValueVlogicK
+Remcos,remcos*.exe,remcos*,NotAvailableDummyValueVlogicK
+Remmon,remmon.exe,remmon,NotAvailableDummyValueVlogicK
+Remobo,remobo.exe,remobo,remobo.en.softonic.com
+Remobo,remobo_client.exe,remobo_client,remobo.en.softonic.com
+Remobo,remobo_tracker.exe,remobo_tracker,remobo.en.softonic.com
+Remote Desktop Plus,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,donkz.nl
+Remote Manipulator System,rfusclient.exe,rfusclient,internetid.ru
+Remote Manipulator System,rfusclient.exe,rfusclient,rmansys.ru
+Remote Ripple,RemoteRipple.exe,RemoteRipple,NotAvailableDummyValueVlogicK
+Remote Utilities,rfusclient.exe,rfusclient,remoteutilities.com
+Remote Utilities,rfusclient.exe,rfusclient,internetid.ru
+Remote Utilities,rutserv.exe,rutserv,remoteutilities.com
+Remote Utilities,rutserv.exe,rutserv,internetid.ru
+Remote Utilities,rutview.exe,rutview,remoteutilities.com
+Remote Utilities,rutview.exe,rutview,internetid.ru
+Remote.it,remote.it.exe,remote.it,auth.api.remote.it
+Remote.it,remote.it.exe,remote.it,api.remote.it
+Remote.it,remote.it.exe,remote.it,remote.it
+Remote.it,remoteit.exe,remoteit,auth.api.remote.it
+Remote.it,remoteit.exe,remoteit,api.remote.it
+Remote.it,remoteit.exe,remoteit,remote.it
+Remote.it,remote-it-installer.exe,remote-it-installer,auth.api.remote.it
+Remote.it,remote-it-installer.exe,remote-it-installer,api.remote.it
+Remote.it,remote-it-installer.exe,remote-it-installer,remote.it
+RemoteCall,agentu.exe,agentu,remotecall.com
+RemoteCall,agentu.exe,agentu,startsupport.com
+RemoteCall,raautoup.exe,raautoup,remotecall.com
+RemoteCall,raautoup.exe,raautoup,startsupport.com
+RemoteCall,rcengmgru.exe,rcengmgru,remotecall.com
+RemoteCall,rcengmgru.exe,rcengmgru,startsupport.com
+RemoteCall,rcmgrsvc.exe,rcmgrsvc,remotecall.com
+RemoteCall,rcmgrsvc.exe,rcmgrsvc,startsupport.com
+RemoteCall,rcstartsupport.exe,rcstartsupport,remotecall.com
+RemoteCall,rcstartsupport.exe,rcstartsupport,startsupport.com
+RemoteCall,remotesupportplayeru.exe,remotesupportplayeru,remotecall.com
+RemoteCall,remotesupportplayeru.exe,remotesupportplayeru,startsupport.com
+RemoteCall,rxstartsupport.exe,rxstartsupport,remotecall.com
+RemoteCall,rxstartsupport.exe,rxstartsupport,startsupport.com
+RemoteDesktopManager,RemoteDesktopManager.exe,RemoteDesktopManager,devolutions.net
+Remotely,Remotely_Agent.exe,Remotely_Agent,NotAvailableDummyValueVlogicK
+Remotely,Remotely_Desktop.exe,Remotely_Desktop,NotAvailableDummyValueVlogicK
+RemotePass,remotepass-access.exe,remotepass-access,remotepass.com
+RemotePass,rpaccess.exe,rpaccess,remotepass.com
+RemotePass,rpwhostscr.exe,rpwhostscr,remotepass.com
+RemotePC,rpclient.exe,rpclient,remotepc.com
+RemotePC,rpclient.exe,rpclient,remotedesktop.com
+RemotePC,rpclient.exe,rpclient,www.remotepc.com
+RemotePC,RemotePC.exe,RemotePC,remotepc.com
+RemotePC,RemotePC.exe,RemotePC,remotedesktop.com
+RemotePC,RemotePC.exe,RemotePC,www.remotepc.com
+RemotePC,remotepchost.exe,remotepchost,remotepc.com
+RemotePC,remotepchost.exe,remotepchost,remotedesktop.com
+RemotePC,remotepchost.exe,remotepchost,www.remotepc.com
+RemotePC,remotepcservice.exe,remotepcservice,remotepc.com
+RemotePC,remotepcservice.exe,remotepcservice,remotedesktop.com
+RemotePC,remotepcservice.exe,remotepcservice,www.remotepc.com
+RemotePC,rpcsuite.exe,rpcsuite,remotepc.com
+RemotePC,rpcsuite.exe,rpcsuite,remotedesktop.com
+RemotePC,rpcsuite.exe,rpcsuite,www.remotepc.com
+RemoteView,remoteview.exe,remoteview,content.rview.com
+RemoteView,remoteview.exe,remoteview,rview.com
+RemoteView,rvagent.exe,rvagent,content.rview.com
+RemoteView,rvagent.exe,rvagent,rview.com
+RemoteView,rvagtray.exe,rvagtray,content.rview.com
+RemoteView,rvagtray.exe,rvagtray,rview.com
+RemSupp,RemSupp.exe,RemSupp,NotAvailableDummyValueVlogicK
+RemSupp,RemSupp_Setup_x64.exe,RemSupp_Setup_x64,NotAvailableDummyValueVlogicK
+RemSupp,Uninstall RemSupp.exe,Uninstall RemSupp,NotAvailableDummyValueVlogicK
+RES Automation Manager,wisshell*.exe,wisshell*,NotAvailableDummyValueVlogicK
+RES Automation Manager,wmc.exe,wmc,NotAvailableDummyValueVlogicK
+RES Automation Manager,wmc_deployer.exe,wmc_deployer,NotAvailableDummyValueVlogicK
+RES Automation Manager,wmcsvc.exe,wmcsvc,NotAvailableDummyValueVlogicK
+Rocket Remote Desktop,RDConsole.exe,RDConsole,NotAvailableDummyValueVlogicK
+Rocket Remote Desktop,RocketRemoteDesktop_Setup.exe,RocketRemoteDesktop_Setup,NotAvailableDummyValueVlogicK
+Rodex RMM,RodexAgent.exe,RodexAgent,NotAvailableDummyValueVlogicK
+Royal TS,royalserver.exe,royalserver,royalapps.com
+Royal TS,royalts.exe,royalts,royalapps.com
+Rport,rport.exe,rport,rport.io
+RuDesktop,rudesktop*.exe,rudesktop*,rudesktop.ru
+RunSmart,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,runsmart.io
+RustDesk,rustdesk.exe,rustdesk,rustdesk.com
+RustDesk,rustdesk.exe,rustdesk,web.rustdesk.com
+RustDesk,rustdesk*.exe,rustdesk*,rustdesk.com
+RustDesk,rustdesk*.exe,rustdesk*,web.rustdesk.com
+S3 Browser,s3browser*.exe,s3browser*,NotAvailableDummyValueVlogicK
+ScreenMeet,ScreenMeetSupport.app,ScreenMeetSupport.app,screenmeet.com
+ScreenMeet,ScreenMeetSupport.app,ScreenMeetSupport.app,scrn.mt
+ScreenMeet,ScreenMeetSupport.exe,ScreenMeetSupport,screenmeet.com
+ScreenMeet,ScreenMeetSupport.exe,ScreenMeetSupport,scrn.mt
+ScreenMeet,ScreenMeet.Support.exe,ScreenMeet.Support,screenmeet.com
+ScreenMeet,ScreenMeet.Support.exe,ScreenMeet.Support,scrn.mt
+SecureCRT,SecureCRT.exe,SecureCRT,NotAvailableDummyValueVlogicK
+Seetrol,seetrolcenter.exe,seetrolcenter,seetrol.co.kr
+Seetrol,seetrolclient.exe,seetrolclient,seetrol.co.kr
+Seetrol,seetrolmyservice.exe,seetrolmyservice,seetrol.co.kr
+Seetrol,seetrolremote.exe,seetrolremote,seetrol.co.kr
+Seetrol,seetrolsetting.exe,seetrolsetting,seetrol.co.kr
+Senso.cloud,aadg.exe,aadg,senso.cloud
+Senso.cloud,SensoClient.exe,SensoClient,senso.cloud
+Senso.cloud,SensoService.exe,SensoService,senso.cloud
+ServerEye,ServerEye,ServerEye,servereye.de
+ServerEye,ServerEye,ServerEye,server-eye.de
+ServerEye,servereye*.exe,servereye*,servereye.de
+ServerEye,servereye*.exe,servereye*,server-eye.de
+ServerEye,ServiceProxyLocalSys.exe,ServiceProxyLocalSys,servereye.de
+ServerEye,ServiceProxyLocalSys.exe,ServiceProxyLocalSys,server-eye.de
+ShellHub,shellhub-agent,shellhub-agent,NotAvailableDummyValueVlogicK
+ShowMyPC,wShowMyPC.exe,wShowMyPC,showmypc.com
+ShowMyPC,showmypc*.exe,showmypc*,showmypc.com
+ShowMyPC,showmypc.exe,showmypc,showmypc.com
+ShowMyPC,smpcsetup.exe,smpcsetup,showmypc.com
+SimpleHelp,simplehelp.exe,simplehelp,simple-help.com
+SimpleHelp,simplehelp.exe,simplehelp,51.255.19.178
+SimpleHelp,simplehelp.exe,simplehelp,51.255.19.179
+SimpleHelp,simplegatewayservice.exe,simplegatewayservice,simple-help.com
+SimpleHelp,simplegatewayservice.exe,simplegatewayservice,51.255.19.178
+SimpleHelp,simplegatewayservice.exe,simplegatewayservice,51.255.19.179
+SimpleHelp,simplehelpcustomer.exe,simplehelpcustomer,simple-help.com
+SimpleHelp,simplehelpcustomer.exe,simplehelpcustomer,51.255.19.178
+SimpleHelp,simplehelpcustomer.exe,simplehelpcustomer,51.255.19.179
+SimpleHelp,simpleservice.exe,simpleservice,simple-help.com
+SimpleHelp,simpleservice.exe,simpleservice,51.255.19.178
+SimpleHelp,simpleservice.exe,simpleservice,51.255.19.179
+SimpleHelp,spsrv.exe,spsrv,simple-help.com
+SimpleHelp,spsrv.exe,spsrv,51.255.19.178
+SimpleHelp,spsrv.exe,spsrv,51.255.19.179
+Site24x7,MEAgentHelper.exe,MEAgentHelper,site24x7.com
+Site24x7,MEAgentHelper.exe,MEAgentHelper,site24x7.eu
+Site24x7,MEAgentHelper.exe,MEAgentHelper,site24x7.in
+Site24x7,MEAgentHelper.exe,MEAgentHelper,site24x7.cn
+Site24x7,MEAgentHelper.exe,MEAgentHelper,site24x7.net.au
+Site24x7,MEAgentHelper.exe,MEAgentHelper,plus.site24x7.com
+Site24x7,MEAgentHelper.exe,MEAgentHelper,plus.site24x7.eu
+Site24x7,MEAgentHelper.exe,MEAgentHelper,plus.site24x7.in
+Site24x7,MEAgentHelper.exe,MEAgentHelper,plus.site24x7.cn
+Site24x7,MEAgentHelper.exe,MEAgentHelper,plus.site24x7.net.au
+Site24x7,MonitoringAgent.exe,MonitoringAgent,site24x7.com
+Site24x7,MonitoringAgent.exe,MonitoringAgent,site24x7.eu
+Site24x7,MonitoringAgent.exe,MonitoringAgent,site24x7.in
+Site24x7,MonitoringAgent.exe,MonitoringAgent,site24x7.cn
+Site24x7,MonitoringAgent.exe,MonitoringAgent,site24x7.net.au
+Site24x7,MonitoringAgent.exe,MonitoringAgent,plus.site24x7.com
+Site24x7,MonitoringAgent.exe,MonitoringAgent,plus.site24x7.eu
+Site24x7,MonitoringAgent.exe,MonitoringAgent,plus.site24x7.in
+Site24x7,MonitoringAgent.exe,MonitoringAgent,plus.site24x7.cn
+Site24x7,MonitoringAgent.exe,MonitoringAgent,plus.site24x7.net.au
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,site24x7.com
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,site24x7.eu
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,site24x7.in
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,site24x7.cn
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,site24x7.net.au
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,plus.site24x7.com
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,plus.site24x7.eu
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,plus.site24x7.in
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,plus.site24x7.cn
+Site24x7,Site24x7PluginAgent.exe,Site24x7PluginAgent,plus.site24x7.net.au
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,site24x7.com
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,site24x7.eu
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,site24x7.in
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,site24x7.cn
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,site24x7.net.au
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,plus.site24x7.com
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,plus.site24x7.eu
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,plus.site24x7.in
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,plus.site24x7.cn
+Site24x7,Site24x7WindowsAgentTrayIcon.exe,Site24x7WindowsAgentTrayIcon,plus.site24x7.net.au
+SkyFex,Deskroll.exe,Deskroll,skyfex.com
+SkyFex,Deskroll.exe,Deskroll,deskroll.com
+SkyFex,DeskRollUA.exe,DeskRollUA,skyfex.com
+SkyFex,DeskRollUA.exe,DeskRollUA,deskroll.com
+SmarTTY,smartty.exe,smartty,NotAvailableDummyValueVlogicK
+Solar-PuTTY,solar-putty.exe,solar-putty,NotAvailableDummyValueVlogicK
+SolarWinds N-central,ncentralagent.exe,ncentralagent,n-able.com
+Sophos-Remote Management System,clientmrinit.exe,clientmrinit,NotAvailableDummyValueVlogicK
+Sophos-Remote Management System,mgntsvc.exe,mgntsvc,NotAvailableDummyValueVlogicK
+Sophos-Remote Management System,routernt.exe,routernt,NotAvailableDummyValueVlogicK
+Sorillus,Sorillus Launcher.exe,Sorillus Launcher,sorillus.com
+Sorillus,Sorillus-Launcher*.exe,Sorillus-Launcher*,sorillus.com
+Splashtop,SRManager.exe,SRManager,splashtop.com
+Splashtop,SRManager.exe,SRManager,api.splashtop.com
+Splashtop,SRManager.exe,SRManager,relay.splashtop.com
+Splashtop,SRManager.exe,SRManager,api.splashtop.eu
+Splashtop,SplashtopRemoteService.exe,SplashtopRemoteService,splashtop.com
+Splashtop,SplashtopRemoteService.exe,SplashtopRemoteService,api.splashtop.com
+Splashtop,SplashtopRemoteService.exe,SplashtopRemoteService,relay.splashtop.com
+Splashtop,SplashtopRemoteService.exe,SplashtopRemoteService,api.splashtop.eu
+Splashtop,Splashtop_Streamer_Windows*.exe,Splashtop_Streamer_Windows*,splashtop.com
+Splashtop,Splashtop_Streamer_Windows*.exe,Splashtop_Streamer_Windows*,api.splashtop.com
+Splashtop,Splashtop_Streamer_Windows*.exe,Splashtop_Streamer_Windows*,relay.splashtop.com
+Splashtop,Splashtop_Streamer_Windows*.exe,Splashtop_Streamer_Windows*,api.splashtop.eu
+Splashtop,SplashtopSOS.exe,SplashtopSOS,splashtop.com
+Splashtop,SplashtopSOS.exe,SplashtopSOS,api.splashtop.com
+Splashtop,SplashtopSOS.exe,SplashtopSOS,relay.splashtop.com
+Splashtop,SplashtopSOS.exe,SplashtopSOS,api.splashtop.eu
+Splashtop,sragent.exe,sragent,splashtop.com
+Splashtop,sragent.exe,sragent,api.splashtop.com
+Splashtop,sragent.exe,sragent,relay.splashtop.com
+Splashtop,sragent.exe,sragent,api.splashtop.eu
+Splashtop,srserver.exe,srserver,splashtop.com
+Splashtop,srserver.exe,srserver,api.splashtop.com
+Splashtop,srserver.exe,srserver,relay.splashtop.com
+Splashtop,srserver.exe,srserver,api.splashtop.eu
+Splashtop,srservice.exe,srservice,splashtop.com
+Splashtop,srservice.exe,srservice,api.splashtop.com
+Splashtop,srservice.exe,srservice,relay.splashtop.com
+Splashtop,srservice.exe,srservice,api.splashtop.eu
+Splashtop,strwinclt.exe,strwinclt,splashtop.com
+Splashtop,strwinclt.exe,strwinclt,api.splashtop.com
+Splashtop,strwinclt.exe,strwinclt,relay.splashtop.com
+Splashtop,strwinclt.exe,strwinclt,api.splashtop.eu
+SpyAnywhere,sysdiag.exe,sysdiag,spytech-web.com
+SpyAnywhere,sysdiag.exe,sysdiag,spyanywhere.com
+SunLogin,OrayRemoteService.exe,OrayRemoteService,sunlogin.oray.com
+SunLogin,OrayRemoteService.exe,OrayRemoteService,client.oray.net
+SunLogin,OrayRemoteShell.exe,OrayRemoteShell,sunlogin.oray.com
+SunLogin,OrayRemoteShell.exe,OrayRemoteShell,client.oray.net
+SunLogin,sunlogin*.exe,sunlogin*,sunlogin.oray.com
+SunLogin,sunlogin*.exe,sunlogin*,client.oray.net
+SuperOps,superops.exe,superops,superopsbeta.com
+SuperOps,superops.exe,superops,superops.ai
+SuperOps,superops.exe,superops,serv.superopsalpha.com
+SuperOps,superops.exe,superops,superopsalpha.com
+SuperOps,superopsticket.exe,superopsticket,superopsbeta.com
+SuperOps,superopsticket.exe,superopsticket,superops.ai
+SuperOps,superopsticket.exe,superopsticket,serv.superopsalpha.com
+SuperOps,superopsticket.exe,superopsticket,superopsalpha.com
+SuperPuTTY,superputty.exe,superputty,NotAvailableDummyValueVlogicK
+SupRemo,Supremo.exe,Supremo,supremocontrol.com
+SupRemo,Supremo.exe,Supremo,nanosystems.it
+SupRemo,supremohelper.exe,supremohelper,supremocontrol.com
+SupRemo,supremohelper.exe,supremohelper,nanosystems.it
+SupRemo,supremoservice.exe,supremoservice,supremocontrol.com
+SupRemo,supremoservice.exe,supremoservice,nanosystems.it
+SupRemo,supremosystem.exe,supremosystem,supremocontrol.com
+SupRemo,supremosystem.exe,supremosystem,nanosystems.it
+SyncroMSP,Syncro.exe,Syncro,syncromsp.com
+SyncroMSP,Syncro.exe,Syncro,kabuto.io
+SyncroMSP,Syncro.exe,Syncro,syncroapi.com
+SyncroMSP,Syncro.exe,Syncro,servably.com
+SyncroMSP,Syncro.exe,Syncro,ld.aurelius.host
+SyncroMSP,Syncro.exe,Syncro,app.kabuto.io
+SyncroMSP,Syncro.exe,Syncro,kabutoservices.com
+SyncroMSP,Syncro.exe,Syncro,repairshopr.com
+SyncroMSP,Syncro.exe,Syncro,attachments.servably.com
+SyncroMSP,Syncro.exe,Syncro,repairtechsolutions.com
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,syncromsp.com
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,kabuto.io
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,syncroapi.com
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,servably.com
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,ld.aurelius.host
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,app.kabuto.io
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,kabutoservices.com
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,repairshopr.com
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,attachments.servably.com
+SyncroMSP,Kabuto.App.Runner.exe,Kabuto.App.Runner,repairtechsolutions.com
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,syncromsp.com
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,kabuto.io
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,syncroapi.com
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,servably.com
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,ld.aurelius.host
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,app.kabuto.io
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,kabutoservices.com
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,repairshopr.com
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,attachments.servably.com
+SyncroMSP,Kabuto.Installer.exe,Kabuto.Installer,repairtechsolutions.com
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,syncromsp.com
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,kabuto.io
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,syncroapi.com
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,servably.com
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,ld.aurelius.host
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,app.kabuto.io
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,kabutoservices.com
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,repairshopr.com
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,attachments.servably.com
+SyncroMSP,Kabuto.Service.Runner.exe,Kabuto.Service.Runner,repairtechsolutions.com
+SyncroMSP,KabutoSetup.exe,KabutoSetup,syncromsp.com
+SyncroMSP,KabutoSetup.exe,KabutoSetup,kabuto.io
+SyncroMSP,KabutoSetup.exe,KabutoSetup,syncroapi.com
+SyncroMSP,KabutoSetup.exe,KabutoSetup,servably.com
+SyncroMSP,KabutoSetup.exe,KabutoSetup,ld.aurelius.host
+SyncroMSP,KabutoSetup.exe,KabutoSetup,app.kabuto.io
+SyncroMSP,KabutoSetup.exe,KabutoSetup,kabutoservices.com
+SyncroMSP,KabutoSetup.exe,KabutoSetup,repairshopr.com
+SyncroMSP,KabutoSetup.exe,KabutoSetup,attachments.servably.com
+SyncroMSP,KabutoSetup.exe,KabutoSetup,repairtechsolutions.com
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,syncromsp.com
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,kabuto.io
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,syncroapi.com
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,servably.com
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,ld.aurelius.host
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,app.kabuto.io
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,kabutoservices.com
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,repairshopr.com
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,attachments.servably.com
+SyncroMSP,Syncro.App.Runner.exe,Syncro.App.Runner,repairtechsolutions.com
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,syncromsp.com
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,kabuto.io
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,syncroapi.com
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,servably.com
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,ld.aurelius.host
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,app.kabuto.io
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,kabutoservices.com
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,repairshopr.com
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,attachments.servably.com
+SyncroMSP,Syncro.Installer.exe,Syncro.Installer,repairtechsolutions.com
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,syncromsp.com
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,kabuto.io
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,syncroapi.com
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,servably.com
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,ld.aurelius.host
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,app.kabuto.io
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,kabutoservices.com
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,repairshopr.com
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,attachments.servably.com
+SyncroMSP,Syncro.Overmind.Service.exe,Syncro.Overmind.Service,repairtechsolutions.com
+SyncroMSP,Syncro.Service.exe,Syncro.Service,syncromsp.com
+SyncroMSP,Syncro.Service.exe,Syncro.Service,kabuto.io
+SyncroMSP,Syncro.Service.exe,Syncro.Service,syncroapi.com
+SyncroMSP,Syncro.Service.exe,Syncro.Service,servably.com
+SyncroMSP,Syncro.Service.exe,Syncro.Service,ld.aurelius.host
+SyncroMSP,Syncro.Service.exe,Syncro.Service,app.kabuto.io
+SyncroMSP,Syncro.Service.exe,Syncro.Service,kabutoservices.com
+SyncroMSP,Syncro.Service.exe,Syncro.Service,repairshopr.com
+SyncroMSP,Syncro.Service.exe,Syncro.Service,attachments.servably.com
+SyncroMSP,Syncro.Service.exe,Syncro.Service,repairtechsolutions.com
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,syncromsp.com
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,kabuto.io
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,syncroapi.com
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,servably.com
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,ld.aurelius.host
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,app.kabuto.io
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,kabutoservices.com
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,repairshopr.com
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,attachments.servably.com
+SyncroMSP,SyncroLive.Agent.exe,SyncroLive.Agent,repairtechsolutions.com
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,syncromsp.com
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,kabuto.io
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,syncroapi.com
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,servably.com
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,ld.aurelius.host
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,app.kabuto.io
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,kabutoservices.com
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,repairshopr.com
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,attachments.servably.com
+SyncroMSP,SyncroLive.Service.exe,SyncroLive.Service,repairtechsolutions.com
+Syncthing,syncthing.exe,syncthing,NotAvailableDummyValueVlogicK
+Syspectr,SyspectrAgent.exe,SyspectrAgent,syspectr.com
+Syspectr,SyspectrAgent.exe,SyspectrAgent,atled.syspectr.com
+Syspectr,SyspectrAgent.exe,SyspectrAgent,app.syspectr.com
+Syspectr,oolocker.exe,oolocker,syspectr.com
+Syspectr,oolocker.exe,oolocker,atled.syspectr.com
+Syspectr,oolocker.exe,oolocker,app.syspectr.com
+Syspectr,oosyspectr.exe,oosyspectr,syspectr.com
+Syspectr,oosyspectr.exe,oosyspectr,atled.syspectr.com
+Syspectr,oosyspectr.exe,oosyspectr,app.syspectr.com
+Syspectr,syspectr.exe,syspectr,syspectr.com
+Syspectr,syspectr.exe,syspectr,atled.syspectr.com
+Syspectr,syspectr.exe,syspectr,app.syspectr.com
+TacticalRMM,TacticalAgent.exe,TacticalAgent,tacticalrmm.com
+TacticalRMM,TacticalAgent.exe,TacticalAgent,docs.tacticalrmm.com
+TacticalRMM,tacticalrmm.exe,tacticalrmm,tacticalrmm.com
+TacticalRMM,tacticalrmm.exe,tacticalrmm,docs.tacticalrmm.com
+Tailscale,tailscale-*.exe,tailscale-*,login.tailscale.com
+Tailscale,tailscale-*.exe,tailscale-*,tailscale.com
+Tailscale,tailscale-*.exe,tailscale-*,tailscale.io
+Tailscale,tailscaled.exe,tailscaled,login.tailscale.com
+Tailscale,tailscaled.exe,tailscaled,tailscale.com
+Tailscale,tailscaled.exe,tailscaled,tailscale.io
+Tailscale,tailscale-ipn.exe,tailscale-ipn,login.tailscale.com
+Tailscale,tailscale-ipn.exe,tailscale-ipn,tailscale.com
+Tailscale,tailscale-ipn.exe,tailscale-ipn,tailscale.io
+Tanium,TaniumClient.exe,TaniumClient,cloud.tanium.com
+Tanium,TaniumCX.exe,TaniumCX,cloud.tanium.com
+Tanium,TaniumExecWrapper.exe,TaniumExecWrapper,cloud.tanium.com
+Tanium,TaniumFileInfo.exe,TaniumFileInfo,cloud.tanium.com
+Tanium,TPowerShell.exe,TPowerShell,cloud.tanium.com
+TeamViewer,TeamViewer.exe,TeamViewer,teamviewer.com
+TeamViewer,TeamViewer.exe,TeamViewer,router15.teamviewer.com
+TeamViewer,TeamViewer.exe,TeamViewer,client.teamviewer.com
+TeamViewer,TeamViewer.exe,TeamViewer,taf.teamviewer.com
+TeamViewer,teamviewer_desktop.exe,teamviewer_desktop,teamviewer.com
+TeamViewer,teamviewer_desktop.exe,teamviewer_desktop,router15.teamviewer.com
+TeamViewer,teamviewer_desktop.exe,teamviewer_desktop,client.teamviewer.com
+TeamViewer,teamviewer_desktop.exe,teamviewer_desktop,taf.teamviewer.com
+TeamViewer,teamviewer_service.exe,teamviewer_service,teamviewer.com
+TeamViewer,teamviewer_service.exe,teamviewer_service,router15.teamviewer.com
+TeamViewer,teamviewer_service.exe,teamviewer_service,client.teamviewer.com
+TeamViewer,teamviewer_service.exe,teamviewer_service,taf.teamviewer.com
+TechInline,techinline.exe,techinline,techinline.net
+TeleDesktop,pstlaunch.exe,pstlaunch,tele-desk.com
+TeleDesktop,ptdskclient.exe,ptdskclient,tele-desk.com
+TeleDesktop,ptdskhost.exe,ptdskhost,tele-desk.com
+Teleport Connect,Teleport Connect Setup-*.exe,Teleport Connect Setup-*,NotAvailableDummyValueVlogicK
+Teramind,tmagentsvc.exe,tmagentsvc,NotAvailableDummyValueVlogicK
+TiFLUX,TiAgent.exe,TiAgent,NotAvailableDummyValueVlogicK
+TiFLUX,TiService.exe,TiService,NotAvailableDummyValueVlogicK
+TiFLUX,TiUpdateService.exe,TiUpdateService,NotAvailableDummyValueVlogicK
+TigerVNC,winvnc4.exe,winvnc4,tigervnc.org
+TigerVNC,tigervnc*.exe,tigervnc*,tigervnc.org
+TightVNC,tvnviewer.exe,tvnviewer,tightvnc.com
+TightVNC,tvnserver.exe,tvnserver,tightvnc.com
+TightVNC,TightVNCViewerPortable*.exe,TightVNCViewerPortable*,tightvnc.com
+tmate,tmate,tmate,NotAvailableDummyValueVlogicK
+ToDesk,todesk.exe,todesk,todesk.com
+ToDesk,todesk.exe,todesk,todesktop.com
+ToDesk,ToDesk_Service.exe,ToDesk_Service,todesk.com
+ToDesk,ToDesk_Service.exe,ToDesk_Service,todesktop.com
+ToDesk,ToDesk_Setup.exe,ToDesk_Setup,todesk.com
+ToDesk,ToDesk_Setup.exe,ToDesk_Setup,todesktop.com
+Total Software Deployment Agent,tniwinagent.exe,tniwinagent,NotAvailableDummyValueVlogicK
+Total Software Deployment Agent,tsdservice.exe,tsdservice,NotAvailableDummyValueVlogicK
+TrustConnect,DocConnect.Agent.exe,DocConnect.Agent,NotAvailableDummyValueVlogicK
+TrustConnect,TrustConnectAgent.exe,TrustConnectAgent,NotAvailableDummyValueVlogicK
+TSplus,wtserver.exe,wtserver,tsplus.net
+TurboMeeting,pcstarter.exe,pcstarter,acceo.com
+TurboMeeting,turbomeeting.exe,turbomeeting,acceo.com
+TurboMeeting,turbomeetingstarter.exe,turbomeetingstarter,acceo.com
+UltraViewer,UltraViewer.exe,UltraViewer,ultraviewer.net
+UltraViewer,UltraViewer_Desktop.exe,UltraViewer_Desktop,ultraviewer.net
+UltraViewer,UltraViewer_Service.exe,UltraViewer_Service,ultraviewer.net
+UltraViewer,UltraViewer_setup*,UltraViewer_setup*,ultraviewer.net
+UltraVNC,winvnc.exe,winvnc,uvnc.com
+UltraVNC,winvnc.exe,winvnc,ultravnc.com
+UltraVNC,UltraVNC*.exe,UltraVNC*,uvnc.com
+UltraVNC,UltraVNC*.exe,UltraVNC*,ultravnc.com
+UltraVNC,uvnc_launch.exe,uvnc_launch,uvnc.com
+UltraVNC,uvnc_launch.exe,uvnc_launch,ultravnc.com
+Veyon,veyon-master.exe,veyon-master,NotAvailableDummyValueVlogicK
+Veyon,veyon-server.exe,veyon-server,NotAvailableDummyValueVlogicK
+Veyon,veyon-service.exe,veyon-service,NotAvailableDummyValueVlogicK
+Veyon,veyon-wcli.exe,veyon-wcli,NotAvailableDummyValueVlogicK
+Veyon,veyon-worker.exe,veyon-worker,NotAvailableDummyValueVlogicK
+Visual Studio Dev Tunnel,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,global.rel.tunnels.api.visualstudio.com
+Visual Studio Dev Tunnel,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,rel.tunnels.api.visualstudio.com
+Visual Studio Dev Tunnel,NotAvailableDummyValueVlogicK,NotAvailableDummyValueVlogicK,devtunnels.ms
+VIZOR,CLBOOT32.EXE,CLBOOT32,NotAvailableDummyValueVlogicK
+VNC Connect (RealVNC),vncserver.exe,vncserver,realvnc.com
+VNC Connect (RealVNC),vncviewer.exe,vncviewer,realvnc.com
+VNC Connect (RealVNC),vncserverui.exe,vncserverui,realvnc.com
+VNC Connect (RealVNC),winvnc*.exe,winvnc*,realvnc.com
+VNC Connect (RealVNC),winvnc.exe,winvnc,realvnc.com
+VNC Connect (RealVNC),winvncsc.exe,winvncsc,realvnc.com
+VNC Connect (RealVNC),winwvc.exe,winwvc,realvnc.com
+WebRDP,webrdp.exe,webrdp,NotAvailableDummyValueVlogicK
+Weezo,weezo setup*.exe,weezo setup*,weezo.me
+Weezo,weezo setup*.exe,weezo setup*,weezo.net
+Weezo,weezo setup*.exe,weezo setup*,weezo.en.softonic.com
+Weezo,weezo.exe,weezo,weezo.me
+Weezo,weezo.exe,weezo,weezo.net
+Weezo,weezo.exe,weezo,weezo.en.softonic.com
+Weezo,weezohttpd.exe,weezohttpd,weezo.me
+Weezo,weezohttpd.exe,weezohttpd,weezo.net
+Weezo,weezohttpd.exe,weezohttpd,weezo.en.softonic.com
+WinSCP (FTP/SFTP),winscp.exe,winscp,NotAvailableDummyValueVlogicK
+Xeox,xeox_service_windows.exe,xeox_service_windows,xeox.com
+Xeox,xeox-agent_*.exe,xeox-agent_*,xeox.com
+Xeox,xeox-agent_x64.exe,xeox-agent_x64,xeox.com
+Xeox,xeox-agent_x86.exe,xeox-agent_x86,xeox.com
+XMReality,XMReality,XMReality,xmreality.com
+Xpra,xpra-launcher.exe,xpra-launcher,NotAvailableDummyValueVlogicK
+Xpra,Xpra-x*_Setup.exe,Xpra-x*_Setup,NotAvailableDummyValueVlogicK
+Xpra,xpra-x86_64_setup.exe,xpra-x86_64_setup,NotAvailableDummyValueVlogicK
+Xshell,xshell.exe,xshell,NotAvailableDummyValueVlogicK
+Yandex Disk,yandexdisk2.exe,yandexdisk2,NotAvailableDummyValueVlogicK
+Zabbix Agent,zabbix_agent*.exe,zabbix_agent*,zabbix.com
+ZeroTier,zero-powershell.exe,zero-powershell,zerotier.com
+ZeroTier,zerotier*.exe,zerotier*,zerotier.com
+ZOC Terminal,zoc.exe,zoc,NotAvailableDummyValueVlogicK
+Zoho Assist,ZohoAssistService.exe,ZohoAssistService,zohoassist.jp
+Zoho Assist,ZohoAssistService.exe,ZohoAssistService,assist.zoho.com
+Zoho Assist,ZohoAssistService.exe,ZohoAssistService,downloads.zohodl.com.cn
+Zoho Assist,ZohoAssistService.exe,ZohoAssistService,zohoassist.com
+Zoho Assist,ZohoAssistService.exe,ZohoAssistService,gateway.zohoassist.com
+Zoho Assist,ZohoAssistService.exe,ZohoAssistService,downloads.zohocdn.com
+Zoho Assist,ZohoAssistService.exe,ZohoAssistService,zohoassist.com.cn
+Zoho Assist,toolsiq.exe,toolsiq,zohoassist.jp
+Zoho Assist,toolsiq.exe,toolsiq,assist.zoho.com
+Zoho Assist,toolsiq.exe,toolsiq,downloads.zohodl.com.cn
+Zoho Assist,toolsiq.exe,toolsiq,zohoassist.com
+Zoho Assist,toolsiq.exe,toolsiq,gateway.zohoassist.com
+Zoho Assist,toolsiq.exe,toolsiq,downloads.zohocdn.com
+Zoho Assist,toolsiq.exe,toolsiq,zohoassist.com.cn
+Zoho Assist,za_connect.exe,za_connect,zohoassist.jp
+Zoho Assist,za_connect.exe,za_connect,assist.zoho.com
+Zoho Assist,za_connect.exe,za_connect,downloads.zohodl.com.cn
+Zoho Assist,za_connect.exe,za_connect,zohoassist.com
+Zoho Assist,za_connect.exe,za_connect,gateway.zohoassist.com
+Zoho Assist,za_connect.exe,za_connect,downloads.zohocdn.com
+Zoho Assist,za_connect.exe,za_connect,zohoassist.com.cn
+Zoho Assist,zaservice.exe,zaservice,zohoassist.jp
+Zoho Assist,zaservice.exe,zaservice,assist.zoho.com
+Zoho Assist,zaservice.exe,zaservice,downloads.zohodl.com.cn
+Zoho Assist,zaservice.exe,zaservice,zohoassist.com
+Zoho Assist,zaservice.exe,zaservice,gateway.zohoassist.com
+Zoho Assist,zaservice.exe,zaservice,downloads.zohocdn.com
+Zoho Assist,zaservice.exe,zaservice,zohoassist.com.cn
+Zoho Assist,ZMAgent.exe,ZMAgent,zohoassist.jp
+Zoho Assist,ZMAgent.exe,ZMAgent,assist.zoho.com
+Zoho Assist,ZMAgent.exe,ZMAgent,downloads.zohodl.com.cn
+Zoho Assist,ZMAgent.exe,ZMAgent,zohoassist.com
+Zoho Assist,ZMAgent.exe,ZMAgent,gateway.zohoassist.com
+Zoho Assist,ZMAgent.exe,ZMAgent,downloads.zohocdn.com
+Zoho Assist,ZMAgent.exe,ZMAgent,zohoassist.com.cn
+Zoho Assist,ZohoMeeting.exe,ZohoMeeting,zohoassist.jp
+Zoho Assist,ZohoMeeting.exe,ZohoMeeting,assist.zoho.com
+Zoho Assist,ZohoMeeting.exe,ZohoMeeting,downloads.zohodl.com.cn
+Zoho Assist,ZohoMeeting.exe,ZohoMeeting,zohoassist.com
+Zoho Assist,ZohoMeeting.exe,ZohoMeeting,gateway.zohoassist.com
+Zoho Assist,ZohoMeeting.exe,ZohoMeeting,downloads.zohocdn.com
+Zoho Assist,ZohoMeeting.exe,ZohoMeeting,zohoassist.com.cn
+Zoho Assist,zohotray.exe,zohotray,zohoassist.jp
+Zoho Assist,zohotray.exe,zohotray,assist.zoho.com
+Zoho Assist,zohotray.exe,zohotray,downloads.zohodl.com.cn
+Zoho Assist,zohotray.exe,zohotray,zohoassist.com
+Zoho Assist,zohotray.exe,zohotray,gateway.zohoassist.com
+Zoho Assist,zohotray.exe,zohotray,downloads.zohocdn.com
+Zoho Assist,zohotray.exe,zohotray,zohoassist.com.cn
+Zoho Assist,Zohours.exe,Zohours,zohoassist.jp
+Zoho Assist,Zohours.exe,Zohours,assist.zoho.com
+Zoho Assist,Zohours.exe,Zohours,downloads.zohodl.com.cn
+Zoho Assist,Zohours.exe,Zohours,zohoassist.com
+Zoho Assist,Zohours.exe,Zohours,gateway.zohoassist.com
+Zoho Assist,Zohours.exe,Zohours,downloads.zohocdn.com
+Zoho Assist,Zohours.exe,Zohours,zohoassist.com.cn
+Zoho Assist,ZohoURSService.exe,ZohoURSService,zohoassist.jp
+Zoho Assist,ZohoURSService.exe,ZohoURSService,assist.zoho.com
+Zoho Assist,ZohoURSService.exe,ZohoURSService,downloads.zohodl.com.cn
+Zoho Assist,ZohoURSService.exe,ZohoURSService,zohoassist.com
+Zoho Assist,ZohoURSService.exe,ZohoURSService,gateway.zohoassist.com
+Zoho Assist,ZohoURSService.exe,ZohoURSService,downloads.zohocdn.com
+Zoho Assist,ZohoURSService.exe,ZohoURSService,zohoassist.com.cn
+ZoneAlarm Access Manager,za_access.exe,za_access,NotAvailableDummyValueVlogicK
